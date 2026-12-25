@@ -1,0 +1,36 @@
+{
+  "type": "flying",
+  "name": "scout",
+  "localizedName": "星辉侦察兵",
+  "description": "星辉军团的基础飞行侦察单位。",
+  "health": 250,
+  "speed": 2.0,
+  "armor": 1,
+  "flying": true,
+  "research": {
+    "parent": "scout-factory",
+    "name": "scout",
+    "cost": 50
+  },
+  "weapons": [
+    {
+      "name": "scout-weapon",
+      "length": 1.2,
+      "reload": 22,
+      "shootSound": "pew",
+      "x": 3.5,
+      "y": 0,
+      "mirror": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 12,
+        "speed": 4.5,
+        "lifetime": 40,
+        "frontColor": "7B68EE",
+        "backColor": "4B0082",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ],
+  "canDrown": false
+}

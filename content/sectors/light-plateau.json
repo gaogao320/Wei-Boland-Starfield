@@ -1,0 +1,33 @@
+{
+  "name": "light-plateau",
+  "localizedName": "光坪",
+  "description": "支线任务：在光子草地上建立前哨，解锁生物质能科技。",
+  "planet": "wei-boland",
+  "sector": 100,
+  "icon": "sector-light-plateau",
+  "difficulty": 2,
+  "captureWave": 8,
+  "isLastSector": false,
+  "startingBlock": "glow-core",
+  "hideDatabase": false,
+  "alwaysUnlocked": false,
+  "researchZone": "wei-boland-tech",
+  "research": {
+    "parent": "night-ridge",
+    "objectives": [
+      { "type": "SectorComplete", "preset": "night-ridge" }
+    ]
+  },
+  "rules": {
+    "coreDestroyClear": true,
+    "unitPayloadsExplode": true,
+    "showSpawns": true,
+    "randomWaveAI": false,
+    "hiddenItems": [
+      "copper", "lead", "graphite", "coal", "titanium",
+      "thorium", "plastanium", "phase-fabric",
+      "surge-alloy", "sand", "scrap", "spore-pod",
+      "pyratite", "blast-compound", "metaglass"
+    ]
+  }
+}

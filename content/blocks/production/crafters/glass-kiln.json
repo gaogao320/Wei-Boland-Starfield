@@ -1,0 +1,62 @@
+{
+  "type": "GenericCrafter",
+  "name": "glass-kiln",
+  "localizedName": "窑炉",
+  "description": "用星尘砂砾和辉光煤块烧制星辉玻璃。",
+  "size": 2,
+  "health": 200,
+  "category": "crafting",
+  "craftTime": 40,
+  "consumes": {
+    "power": 1.5,
+    "items": {
+      "items": [
+        {
+          "item": "star-dust",
+          "amount": 2
+        },
+        {
+          "item": "glow-coal",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "star-glass",
+    "amount": 1
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 40
+    },
+    {
+      "item": "star-iron",
+      "amount": 20
+    }
+  ],
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawWarmupRegion",
+        "suffix": "-top",
+        "color": "ffffffff"
+      }
+    ]
+  },
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-smelter",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

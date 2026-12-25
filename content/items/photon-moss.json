@@ -1,0 +1,17 @@
+{
+  "type": "Item",
+  "name": "photon-moss",
+  "localizedName": "光子苔藓",
+  "description": "散发着荧光的苔藓。极度易燃，一旦起火会迅速蔓延。",
+  "color": "32CD32",
+  "flammability": 2.5,
+  "explosiveness": 0.2,
+  "hardness": 0,
+  "cost": 1,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-shard",
+    "name": "photon-moss"
+  }
+}

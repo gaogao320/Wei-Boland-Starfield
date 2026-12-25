@@ -1,0 +1,12 @@
+{
+  "type": "Item",
+  "name": "star-iron",
+  "localizedName": "星辉铁",
+  "description": "炜博兰星域的基础金属，用于建造结构方块。",
+  "color": "A9A9A9",
+  "hardness": 2,
+  "cost": 1,
+  "alwaysUnlocked": true,
+  "shownPlanets": [ "wei-boland" ],
+  "research": "star-shard"
+}

@@ -1,0 +1,59 @@
+{
+  "type": "mech",
+  "name": "po-jun",
+  "localizedName": "破军·霹雳斧",
+
+  "description": "【T1 陆军战门】重型突击机甲，发射高爆碎甲刃。受限于武器仰角，无法攻击空中单位，请务必搭配防空火力掩护。",
+
+  "speed": 1.2,
+  "hitSize": 9,
+  "health": 1050,
+  "armor": 3,
+  "range": 220,
+  "targetAir": false,
+  "targetGround": true,
+  "weapons": [
+    {
+      "name": "po-jun-weopen",
+      "x": 8,
+      "y": 0,
+      "shootX": 0,
+      "shootY": 6,
+      "reload": 15,
+      "top": true,
+      "ejectEffect": "casing1",
+      "shoot": {
+        "shots": 5,
+        "shotDelay": 3
+      },
+      "shootSound": "shoot",
+      "bullet": {
+        "type": "BasicBulletType",
+
+        // 不写 sprite，默认使用原版子弹贴图
+
+        "width": 18, // 👈 宽度拉长，像刀身
+        "height": 4, // 👈 高度压扁，像刀刃
+        "spin": 25, // 👈 高速旋转
+
+        "damage": 20,
+        "lifetime": 60,
+        "speed": 4.5,
+        "homingPower": 0.04,
+
+        "pierceArmor": true,
+        "pierce": true,
+        "pierceCap": 1,
+
+        // 👈 核心：用原版的染色系统给它上色
+        "backColor": "d06b53", // 边缘深橙红
+        "frontColor": "ffa665", // 中心亮橙黄
+        "lightColor": "ffa665", // 微微发光
+
+        "shootEffect": "shootSmall",
+        "smokeEffect": "shootSmallSmoke",
+        "hitEffect": "hitLancer"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "type": "MendProjector",
+  "name": "repair-station",
+  "localizedName": "建筑修复器",
+  "description": "自动修复范围内的己方建筑，不修复单位。消耗电力，可通入光敏薄膜延长修复范围。",
+  "size": 1,
+  "health": 400,
+  "armor": 3,
+  "category": "effect",
+  "range": 50,
+  "reload": 240,
+  "healPercent": 4,
+  "healUnits": false,
+  "healBlocks": true,
+  "phaseRangeBoost": 30,
+  "phaseUseTime": 120,
+  "hasPower": true,
+  "consumePower": 1.0,
+  "itemCapacity": 10,
+  "consumes": {
+    "power": 1.0
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 10
+    },
+    {
+      "item": "star-iron",
+      "amount": 5
+    },
+    {
+      "item": "photo-film",
+      "amount": 5
+    },
+    {
+      "item": "silicon",
+      "amount": 10
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

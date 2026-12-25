@@ -1,0 +1,41 @@
+{
+  "type": "BeamDrill",
+  "name": "quartz-collector",
+  "localizedName": "源核",
+  "description": "星域开发局的 2 代终极指挥枢纽。拥有极其庞大的物资存储能力，并提供核心建造无人机。",
+  "size": 2,
+  "health": 400,
+  "armor": 3,
+  "category": "production",
+  "range": 5,
+  "drillTime": 150,
+  "fogRadius": 3,
+  "tier": 5,
+  "hasPower": true,
+  "consumePower": 90,
+  "canMine": { "type": "quartz-wall-ore" },
+  "consumes": {
+    "power": 0.5
+  },
+    "requirements": [
+      {
+        "item": "star-iron",
+        "amount": 60
+      },
+      {
+        "item": "quartz",
+        "amount": 20
+      }
+    ],
+    "alwaysUnlocked": false,
+    "shownPlanets": [ "wei-boland" ],
+    "research": {
+      "parent": "star-drill",
+      "objectives": [
+        {
+          "type": "OnSector",
+          "preset": "night-ridge"
+        }
+      ]
+    }
+  }

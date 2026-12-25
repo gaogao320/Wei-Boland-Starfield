@@ -1,0 +1,55 @@
+{
+  "type": "flying",
+  "name": "glow-scout",
+  "localizedName": "星辉侦察机",
+  "description": "星辉军团的基础飞行侦察单位，每侧搭载两个微型火箭弹发射巢。",
+  "health": 400,
+  "speed": 2.2,
+  "accel": 0.09,
+  "drag": 0.04,
+  "rotateSpeed": 5.5,
+  "armor": 2,
+  "hitSize": 10,
+  "flying": true,
+  "targetAir": true,
+  "targetGround": true,
+  "research": {
+    "parent": "scout-reconstructor",
+    "name": "glow-scout",
+    "cost": 120
+  },
+  "weapons": [
+    {
+      "name": "glow-scout-weapon",
+      "x": 4,
+      "y": 0,
+      "mirror": true,
+      "reload": 50,
+      "shootCone": 30,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "shootSound": "shootMissileShort",
+      "shoot": {
+        "type": "ShootBarrel",
+        "barrels": [ -3, -1, 0, -3, 1, 0 ]
+      },
+      "bullet": {
+        "type": "MissileBulletType",
+        "damage": 45,
+        "speed": 4,
+        "lifetime": 60,
+        "width": 6,
+        "height": 10,
+        "splashDamage": 25,
+        "splashDamageRadius": 16,
+        "homingPower": 0.06,
+        "homingRange": 60,
+        "frontColor": "FFA665ff",
+        "backColor": "D06B53ff",
+        "hitColor": "FFA665ff",
+        "lightColor": "FFA665ff",
+        "lightRadius": 15
+      }
+    }
+  ]
+}

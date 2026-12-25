@@ -1,0 +1,54 @@
+{
+  "type": "Drill",
+  "name": "glow-electric-drill",
+  "localizedName": "辉光电力钻头",
+  "description": "利用强大电力驱动的高速钻头。通入晶化水可进一步提升采掘速度。",
+  "size": 2,
+  "health": 500,
+  "armor": 2,
+  "category": "production",
+  "tier": 4, // 挖掘等级4（前期完全够用）
+  "drillTime": 100, // 基础钻探速度（比基础钻头快）
+  "rotateSpeed": 6, // 钻头旋转动画
+  "warmupSpeed": 0.02,
+
+  "hasPower": true,
+  "consumePower": 2.0, // 耗电
+  "liquidBoostIntensity": 1.8, // 通水后速度 1.8 倍
+
+  "consumes": {
+    "power": 2.0,
+    "liquid": {
+      "liquid": "crystal-water",
+      "amount": 0.1,
+      "optional": true // 液体可选，不通水也能用
+    }
+  },
+
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 50
+    },
+    {
+      "item": "star-iron",
+      "amount": 30
+    },
+    {
+      "item": "star-glass",
+      "amount": 20
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+
+  "research": {
+    "parent": "star-drill",
+    "objectives": [
+      {
+        "type": "OnSector", // 只要玩家进入沙岸关卡，立刻解锁
+        "preset": "sand-shore" // ⚠️确保你的沙岸关卡内部ID叫 sand-shore
+      }
+    ]
+  }
+}

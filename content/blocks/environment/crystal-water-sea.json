@@ -1,0 +1,16 @@
+{
+  "type": "ShallowLiquid",
+  "name": "crystal-water-sea",
+  "localizedName": "晶化水域",
+  "description": "晶化水汇聚形成的浅水湾，允许放置液体建筑。",
+  "variants": 3,
+  "isLiquid": true,
+  "liquid": "crystal-water",
+  "liquidDrop": "crystal-water",
+  "liquidOpacity": 0.6,
+  "speedMultiplier": 0.7,
+  "status": "wet",
+  "statusDuration": 120,
+  "alwaysUnlocked": true,
+  "shownPlanets": [ "wei-boland" ]
+}

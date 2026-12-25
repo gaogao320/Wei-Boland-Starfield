@@ -1,0 +1,37 @@
+{
+  "type": "mech",
+  "name": "ji-ying",
+  "localizedName": "疾影·斥候",
+  "description": "轻型陆军侦察单位，速度极快，负责前期探图和骚扰。",
+  "health": 300,
+  "armor": 1,
+  "speed": 1.5,
+  "hitSize": 8,
+  "targetAir": true,
+  "targetGround": true,
+  "lightColor": "7B68EE",
+  "weapons": [
+    {
+      "name": "ji-ying-weapon",
+      "x": 7,
+      "y": 0,
+      "mirror": true,
+      "reload": 15,
+      "shootCone": 60,
+      "shootSound": "shoot",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 12,
+        "speed": 6,
+        "lifetime": 25,
+        "width": 4,
+        "height": 4,
+        "frontColor": "7B68EEff",
+        "backColor": "4B0082ff",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ],
+  "research": "scout-factory"
+
+}

@@ -1,0 +1,13 @@
+{
+  "type": "Router",
+  "name": "glow-router",
+  "localizedName": "辉光路由器",
+  "description": "将传入的物品随机分配到所有输出方向。",
+  "size": 1,
+  "health": 80,
+  "requirements": [
+    { "item": "star-shard", "amount": 4 }
+  ],
+  "category": "distribution",
+  "research": "glow-conveyor"
+}

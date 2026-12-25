@@ -1,0 +1,54 @@
+{
+  "type": "SectorPreset",
+  "name": "night-ridge",
+  "localizedName": "夜岗",
+  "description": "高岗坡地，夜间气温极低且缺乏光照。防守 10 波敌军，抵挡 Crux 的空中侦察力量。",
+  "planet": "wei-boland",
+  "sector": 1,
+  "difficulty": 3,
+
+  // 胜利条件
+  "winWave": 15,
+  "captureWave": 15,
+  "isLastSector": false,
+
+  // 地图规则（如果在编辑器里没有覆盖，这里会作为默认规则）
+  "rules": {
+
+    "ambientLight": 0.6,
+    "hiddenItems": [
+      "copper",
+      "lead",
+      "metaglass",
+      "graphite",
+      "sand",
+      "coal",
+      "titanium",
+      "thorium",
+      "scrap",
+      "plastanium",
+      "phase-fabric",
+      "surge-alloy",
+      "spore-pod",
+      "blast-compound",
+      "pyratite"
+    ]
+  },
+
+  // 解锁条件：必须在「荒原」通关后解锁
+  "research": {
+    "parent": "wasteland",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "wasteland"
+      }
+    ]
+  },
+
+  // 星球界面缩略图
+  "icon": "sector-night-ridge",
+  "showSectorLanding": true,
+  "allowLaunchLoadout": true,
+  "alwaysUnlocked": false
+}

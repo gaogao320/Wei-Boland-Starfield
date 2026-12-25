@@ -1,0 +1,48 @@
+{
+  "name": "outpost",
+  "localizedName": "前哨站",
+  "description": "主线分支：摧毁Crux前哨基地，缴获侦察单位制造技术。",
+  "planet": "wei-boland",
+  "sector": 101,
+  "icon": "sector-outpost",
+  "attack": true,
+  "difficulty": 3,
+  "captureWave": 1,
+  "isLastSector": false,
+  "startingBlock": "glow-core",
+  "hideDatabase": false,
+  "alwaysUnlocked": false,
+  "researchZone": "wei-boland-tech",
+  "research": {
+    "parent": "night-ridge",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "night-ridge"
+      }
+    ]
+  },
+  "rules": {
+    "coreDestroyClear": true,
+    "unitPayloadsExplode": true,
+    "showSpawns": true,
+    "randomWaveAI": false,
+    "hiddenItems": [
+      "copper",
+      "lead",
+      "graphite",
+      "coal",
+      "titanium",
+      "thorium",
+      "plastanium",
+      "phase-fabric",
+      "surge-alloy",
+      "sand",
+      "scrap",
+      "spore-pod",
+      "pyratite",
+      "blast-compound",
+      "metaglass"
+    ]
+  }
+}

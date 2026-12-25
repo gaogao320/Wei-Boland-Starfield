@@ -1,0 +1,15 @@
+{
+  "type": "Item",
+  "name": "star-dust",
+  "localizedName": "星尘砂砾",
+  "description": "富含特殊矿物的星尘，是冶炼的基础材料。",
+  "color": "D2B48C",
+  "hardness": 0,
+  "cost": 1,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-shard",
+    "name": "star-dust"
+  }
+}

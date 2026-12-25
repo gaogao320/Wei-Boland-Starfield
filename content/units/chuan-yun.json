@@ -1,0 +1,89 @@
+{
+  "type": "flying",
+  "name": "chuan-yun",
+  "localizedName": "穿云·疾风矢",
+  "description": "【T1 空军战门】重装武装截击机。",
+  "speed": 3.0,
+  "health": 1080,
+  "armor": 3,
+  "hitSize": 16,
+  "flying": true,
+  "flyingLayer": 90.0,
+  "drag": 0.05,
+  "accel": 0.08,
+  "engineOffset": 10,
+  "engineSize": 1.5,
+  "engineColor": "FFA665ff",
+
+  "weapons": [
+    {
+      "name": "chuan-yun-cannon",
+      "x": 8,
+      "y": 0,
+      "mirror": true,
+      "reload": 15,
+      "recoil": 2,
+      "rotate": true,
+      "rotateSpeed": 2.0,
+      "top": true,
+      "shootSound": "shoot",
+      "shoot": {
+        "type": "ShootBarrel",
+        "shots": 2,
+        "barrels": [ 2, 0, 0, -2, 0, 0 ]
+      },
+      "bullet": {
+        "type": "BasicBulletType",
+        "layer": 130, // 👈 恢复 layer 110
+        "damage": 15,
+        "speed": 10,
+        "lifetime": 30,
+        "width": 6,
+        "height": 6,
+        "frontColor": "FFA665ff",
+        "backColor": "d06b53ff",
+        "pierceArmor": true,
+        "hitEffect": "hitBulletSmall"
+
+      }
+    },
+    {
+      "name": "chuan-yun-missile-pod",
+      "x": 0,
+      "y": 8,
+      "reload": 90,
+      "shootSound": "shootMissile",
+      "mirror": false,
+      "rotate": true,
+      "rotateSpeed": 2.0,
+      "shootCone": 30,
+      "top": true,
+      "shoot": {
+        "shots": 3,
+        "shotDelay": 5
+      },
+      "bullet": {
+        "type": "MissileBulletType",
+        "layer": 130, // 👈 恢复 layer 110
+        "damage": 40,
+        "speed": 5,
+        "lifetime": 40,
+        "width": 8,
+        "height": 8,
+        "homingPower": 0.08,
+        "homingRange": 120,
+        "splashDamage": 20,
+        "splashDamageRadius": 24,
+        "frontColor": "FFA665ff",
+        "backColor": "d06b53ff",
+
+        "hitEffect": "massiveExplosion",
+        "incendChance": 0.8,
+        "incendAmount": 3,
+        "incendSpread": 8,
+        "status": "burning",
+        "statusDuration": 300
+      }
+    }
+  ]
+}

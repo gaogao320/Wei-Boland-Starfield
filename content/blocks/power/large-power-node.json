@@ -1,0 +1,40 @@
+{
+  "type": "PowerNode",
+  "name": "large-power-node",
+  "localizedName": "大型电力节点",
+  "description": "大功率电力传输节点。拥有极广的连接范围和更多的连接上限。",
+  "size": 2,
+  "health": 300,
+  "category": "power",
+  "maxNodes": 30,
+  "laserRange": 30,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 20
+    },
+    {
+      "item": "star-glass",
+      "amount": 15
+    },
+    {
+      "item": "star-iron",
+      "amount": 10
+    },
+    {
+      "item": "quartz",
+      "amount": 10
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "power-node",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "twin-ridges"
+      }
+    ]
+  }
+}

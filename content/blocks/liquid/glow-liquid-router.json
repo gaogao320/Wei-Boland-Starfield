@@ -1,0 +1,42 @@
+{
+  "type": "LiquidRouter",
+  "name": "glow-liquid-router",
+  "localizedName": "辉光液体路由器",
+  "description": "将液体分配到多个方向。",
+  "size": 1,
+  "health": 60,
+  "liquidCapacity": 10,
+  "category": "liquid",
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 4
+    },
+    {
+      "item": "star-glass",
+      "amount": 2
+    }
+  ],
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawLiquidTile",
+        "drawLiquid": "crystal-water",
+        "padding": 2
+      }
+    ]
+  },
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-conduit",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+ {
+  "type": "PowerTurret",
+  "name": "violet-arc",
+  "localizedName": "紫电",
+  "description": "电力驱动的穿透激光炮，发射无限穿透的紫色光束，射速与蓝瑟一致。",
+  "size": 1,
+  "health": 400,
+  "armor": 2,
+  "category": "turret",
+  "outlineColor": "2d2f39",
+  "outlineRadius": 2,
+  "range": 180,
+  "trackingRange": 200,
+  "reload": 90,
+  "shots": 1,
+  "inaccuracy": 0,
+  "shootCone": 15,
+  "rotateSpeed": 3,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootLaser",
+  "heatColor": "9B89FFff",
+  "cooldownTime": 120,
+  "recoil": 2,
+  "shake": 1,
+  "consumePower": 0.75,
+  "hasPower": true,
+
+  "consumes": {
+    "power": 0.75,
+
+    "coolant": {
+      "type": "ConsumeCoolant",
+      "amount": 0.1,
+      "optional": true
+
+    }
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 60
+    },
+    {
+      "item": "star-iron",
+      "amount": 40
+    },
+    {
+      "item": "glow-alloy",
+      "amount": 20
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-vault",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  },
+  "shootType": {
+    "type": "LaserBulletType",
+    "damage": 100,
+    "length": 180,
+    "width": 18,
+    "lifetime": 20,
+    "sideWidth": 0,
+    "sideLength": 0,
+    "pierce": true,
+    "pierceCap": -1,
+    "pierceBuilding": true,
+    "colors": [ "9B89FFff", "7B68EEff", "4B0082ff" ],
+    "lightColor": "9B89FFff",
+    "lightRadius": 25,
+    "hitEffect": "hitLaser",
+    "despawnEffect": "hitLaser",
+    "shootEffect": "lancerLaserShoot",
+    "smokeEffect": "none",
+    "status": "shocked",
+    "statusDuration": 30
+  }
+}

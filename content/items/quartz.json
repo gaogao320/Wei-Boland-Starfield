@@ -1,0 +1,20 @@
+{
+  "type": "Item",
+  "name": "quartz",
+  "localizedName": "石英",
+  "description": "第二关解锁的矿物，用于高级合成和光学设备。",
+  "color": "E8E8FF",
+  "hardness": 3,
+  "cost": 2,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-graphite",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

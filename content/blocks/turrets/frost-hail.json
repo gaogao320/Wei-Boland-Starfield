@@ -1,0 +1,110 @@
+{
+  "type": "ItemTurret",
+  "name": "frost-hail",
+  "localizedName": "霜雹",
+  "description": "中速追踪炮台，发射带追踪能力的冰霜弹丸，类似原版冰雹但有追踪效果。",
+  "size": 1,
+  "health": 500,
+  "armor": 2,
+  "category": "turret",
+  "outlineColor": "2d2f39",
+  "outlineRadius": 2,
+  "range": 280,
+  "trackingRange": 300,
+  "reload": 120,
+  "shots": 1,
+  "inaccuracy": 3,
+  "shootCone": 60,
+  "rotateSpeed": 8,
+  "targetAir": false,
+  "targetGround": true,
+  "shootSound": "shoot",
+  "heatColor": "87CEEBff",
+  "cooldownTime": 60,
+  "recoil": 1,
+  "shake": 1,
+  "ammoUseEffect": "none",
+  "maxAmmo": 40,
+  "consumes": {
+    "coolant": {
+      "type": "ConsumeCoolant",
+      "amount": 0.1,
+      "optional": true
+    }
+  },
+  "ammoTypes": {
+    "star-shard": {
+      "type": "BasicBulletType",
+      "damage": 70,
+      "speed": 3.5,
+      "lifetime": 75,
+      "width": 10,
+      "height": 10,
+      "homingPower": 0.08,
+      "homingRange": 60,
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall",
+      "shootEffect": "none",
+      "smokeEffect": "shootSmallSmoke",
+      "pierce": false,
+      "pierceArmor": true,
+      "ammoMultiplier": 2
+    },
+    "glow-graphite": {
+      "type": "BasicBulletType",
+      "damage": 90,
+      "speed": 4,
+      "lifetime": 67,
+      "width": 12,
+      "height": 12,
+      "homingPower": 0.08,
+      "homingRange": 60,
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall",
+      "shootEffect": "none",
+      "smokeEffect": "shootSmallSmoke",
+      "pierce": true,
+      "pierceCap": 1,
+      "pierceArmor": true,
+      "ammoMultiplier": 3
+    },
+    "blast-crystal": {
+      "type": "BasicBulletType",
+      "damage": 80,
+      "speed": 4.5,
+      "lifetime": 62,
+      "width": 14,
+      "height": 14,
+      "homingPower": 0.06,
+      "homingRange": 60,
+      "splashDamage": 60,
+      "splashDamageRadius": 36,
+      "incendChance": 1.0,
+      "incendAmount": 2,
+      "incendSpread": 5,
+      "status": "burning",
+      "statusDuration": 240,
+      "hitEffect": "massiveExplosion",
+      "despawnEffect": "massiveExplosion",
+      "shootEffect": "none",
+      "smokeEffect": "shootSmallSmoke",
+      "pierceArmor": true,
+      "frontColor": "FF4500ff",
+      "backColor": "cc3300ff",
+      "ammoMultiplier": 2
+    }
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 30
+    },
+    {
+      "item": "star-iron",
+      "amount": 15
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": "star-vault"
+}

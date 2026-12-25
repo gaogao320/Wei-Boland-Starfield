@@ -1,0 +1,191 @@
+{
+  "name": "wei-boland",
+  "localizedName": "炜博兰",
+  "parent": "wei-boland-sun",
+  "iconColor": "7B4A8A",
+  "orbitRadius": 55.0, // 👈 拉远轨道，远离太阳
+  "orbitTime": 400,
+  "rotateTime": 120,
+  "hasAtmosphere": true,
+  "updateLighting": true,
+  "atmosphereRadIn": 0.0,
+  "atmosphereRadOut": 0.15,
+  "atmosphereColor": "7B4A8A60",
+  "lightColor": "9B6ABF60",
+  "landCloudColor": "8A6A9A60",
+  "allowSelfSectorLaunch": false,
+  "defaultAttributes": {
+    "spores": -1,
+    "steam": 1
+  },
+  "generator": {
+    "type": "AsteroidGenerator"
+  },
+  "rules": {
+    "coreDestroyClear": true,
+    "worldProcessorPlayerLink": true,
+    "unitPayloadsExplode": true,
+    "showSpawns": true,
+    "logicUnitDeconstruct": true,
+    "randomWaveAI": false
+  },
+  "drawOrbit": true,
+  "accessible": true,
+  "lightSrcFrom": 0,
+  "lightSrcTo": 0.8,
+  "lightDstFrom": 0.25,
+  "lightDstTo": 0.85,
+  "defaultCore": "glow-core",
+  "sectorSeed": 0,
+  "alwaysUnlocked": true,
+  "startSector": 0,
+  "sectorSize": 4.0,
+  "clearSectorOnLose": true,
+  "allowSectorInvasion": false,
+  "allowLaunchToNumbered": false,
+  "allowCampaignRules": true,
+  "showRtsAIRule": false,
+  "enemyCoreSpawnReplace": true,
+  "allowLaunchSchematics": true,
+  "allowWaveSimulation": true,
+  "launchMusic": "game4",
+  "allowLaunchLoadout": true,
+  "launchCapacityMultiplier": 0.5,
+  "tidalLock": false,
+  "prebuildBase": true,
+  "radius": 0.85, // 👈 核心修复：恢复半径，区块图标就不会飞出去了
+  "bloom": true,
+  "visible": true,
+  "minZoom": 0.001,
+  "maxZoom": 10,
+
+  "cloudMesh": { // 👈 保留了你当前想要的云层
+    "type": "MultiMesh",
+    "meshes": [
+      {
+        "type": "HexSkyMesh",
+        "planet": "wei-boland",
+        "seed": 9,
+        "speed": 2.8,
+        "radius": 0.07,
+        "divisions": 5,
+        "color": "8A6A9A80",
+        "octaves": 2,
+        "persistence": 0.42,
+        "scl": 0.9,
+        "thresh": 0.43
+      },
+      {
+        "type": "HexSkyMesh",
+        "planet": "wei-boland",
+        "seed": 19,
+        "speed": 1,
+        "radius": 0.15,
+        "divisions": 5,
+        "color": "9A7AAA50",
+        "octaves": 2,
+        "persistence": 0.4,
+        "scl": 0.5,
+        "thresh": 0.45
+      },
+      {
+        "type": "HexSkyMesh",
+        "planet": "wei-boland",
+        "seed": 29,
+        "speed": 0.6,
+        "radius": 0.2,
+        "divisions": 5,
+        "color": "AA8ABA30",
+        "octaves": 2,
+        "persistence": 0.38,
+        "scl": 0.3,
+        "thresh": 0.47
+      },
+      {
+        "type": "HexSkyMesh",
+        "planet": "wei-boland",
+        "seed": 39,
+        "speed": 0.8,
+        "radius": 0.25,
+        "divisions": 5,
+        "color": "8A6A9A20",
+        "octaves": 2,
+        "persistence": 0.38,
+        "scl": 0.3,
+        "thresh": 0.6
+      },
+      {
+        "type": "HexSkyMesh",
+        "planet": "wei-boland",
+        "seed": 49,
+        "speed": 1.2,
+        "radius": 0.3,
+        "divisions": 5,
+        "color": "AA8ABA15",
+        "octaves": 2,
+        "persistence": 0.38,
+        "scl": 0.3,
+        "thresh": 0.75
+      }
+    ]
+  },
+
+  "mesh": { // 👈 恢复源代码的深紫灰外观
+    "type": "MultiMesh",
+    "meshes": [
+      {
+        "type": "NoiseMesh",
+        "planet": "wei-boland",
+        "seed": 204,
+        "color1": "3A2A4A",
+        "color2": "2A1A3A",
+        "divisions": 6,
+        "radius": 1,
+        "octaves": 10,
+        "persistence": 0.5,
+        "scale": 1,
+        "mag": 0.5
+      },
+      {
+        "type": "NoiseMesh",
+        "planet": "wei-boland",
+        "seed": 3,
+        "color1": "2A1A3A",
+        "color2": "1A0A2A",
+        "divisions": 6,
+        "radius": 1,
+        "octaves": 6,
+        "persistence": 0.5,
+        "scale": 0.5,
+        "mag": 0.5
+      },
+      {
+        "type": "NoiseMesh",
+        "planet": "wei-boland",
+        "seed": 2,
+        "color1": "4A2A5A",
+        "color2": "2A1A3A",
+        "divisions": 6,
+        "radius": 0.982,
+        "octaves": 8,
+        "persistence": 0.5,
+        "scale": 2,
+        "mag": 0.5
+      },
+      {
+        "type": "NoiseMesh",
+        "planet": "wei-boland",
+        "seed": 9,
+        "color1": "5A3A6A",
+        "color2": "4A2A5A",
+        "divisions": 3,
+        "radius": 0.3,
+        "octaves": 8,
+        "persistence": 0.5,
+        "scale": 5,
+        "mag": 0.5
+      }
+    ]
+  },
+  "defaultEnv": 225
+}

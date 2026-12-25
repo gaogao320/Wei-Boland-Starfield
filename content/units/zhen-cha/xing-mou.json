@@ -1,0 +1,70 @@
+{
+  "type": "mech",
+  "name": "xing-mou",
+  "localizedName": "星眸·巡天",
+  "description": "重型陆军侦察单位，左右双主炮配合右肩双管机枪，拥有强大的自卫火力与战场感知能力。",
+  "health": 850,
+  "armor": 3,
+  "speed": 1.1,
+  "hitSize": 14,
+  "targetAir": true,
+  "targetGround": true,
+  "lightColor": "7B68EEff",
+  "weapons": [
+    {
+      "name": "xing-mou-weapon",
+      "x": 8,
+      "y": 0,
+      "mirror": true,
+      "rotate": true,
+      "rotateSpeed": 0,
+      "reload": 40,
+      "shootCone": 45,
+      "shootSound": "shoot",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 40,
+        "speed": 7,
+        "lifetime": 40,
+        "width": 6,
+        "height": 6,
+        "frontColor": "7B68EEff",
+        "backColor": "4B0082ff",
+        "hitColor": "7B68EEff",
+        "lightColor": "7B68EEff",
+        "lightRadius": 12,
+        "hitEffect": "hitBulletSmall",
+        "despawnEffect": "hitBulletSmall"
+      }
+    },
+    {
+      "name": "xing-mou-mg",
+      "x": 4,
+      "y": -1,
+      "mirror": false,
+      "rotate": true,
+      "rotateSpeed": 3,
+      "reload": 10,
+      "shootCone": 60,
+      "shootSound": "pew",
+      "shoot": {
+        "type": "ShootBarrel",
+        "barrels": [ 0, 0, 0, 0, -2, 0 ]
+      },
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 10,
+        "speed": 9,
+        "lifetime": 25,
+        "width": 3,
+        "height": 3,
+        "frontColor": "FFA665ff",
+        "backColor": "D06B53ff",
+        "hitColor": "FFA665ff",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ],
+  "research": "zhui-feng"
+
+}

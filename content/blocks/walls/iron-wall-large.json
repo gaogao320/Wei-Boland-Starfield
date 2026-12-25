@@ -1,0 +1,21 @@
+{
+  "type": "Wall",
+  "name": "iron-wall-large",
+  "localizedName": "星辉铁墙·大型",
+  "description": "大面积的激光吸收墙体，能有效掩护后方的核心与工厂。",
+  "health": 2000,
+  "size": 2,
+  "armor": 8,
+  "absorbLasers": true,
+  "category": "defense",
+  "requirements": [
+    { "item": "star-shard", "amount": 10 },
+    { "item": "star-iron", "amount": 30 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "iron-wall",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "wei-boland-sun",
+  "localizedName": "炜博兰恒星",
+  "radius": 10.0,
+  "accessible": false,
+  "visible": true,
+  "alwaysUnlocked": true,
+  "drawOrbit": false,
+  "rotateTime": 600,
+  "bloom": true,
+  "iconColor": "ffaa00",
+  "children": [
+    "wei-boland"
+  ],
+  "mesh": {
+    "type": "SunMesh",
+    "planet": "wei-boland-sun",
+    "divisions": 6,
+    "octaves": 5,
+    "persistence": 0.3,
+    "scl": 3,
+    "pow": 1.2,
+    "mag": 0.8,
+    "colorScale": 1.1,
+    "colors": [
+      "FFDD66",
+      "FFBB55",
+      "FF8800",
+      "FF5500",
+      "FF2200"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "type": "PowerTurret",
+  "name": "tian-mao",
+  "localizedName": "天矛",
+  "description": "双管虚弱激光电力炮。持续照射并施加虚弱，压制敌方机动与火力。",
+  "size": 2,
+  "health": 1800,
+  "armor": 3,
+  "category": "turret",
+  "range": 240,
+  "reload": 72,
+  "shots": 2,
+  "shootX": 0,
+  "shootY": 0,
+  "recoil": 0.5,
+  "rotateSpeed": 7,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootLaser",
+  "heatColor": "9B89FFff",
+  "shoot": {
+    "type": "ShootBarrel",
+    "shots": 2,
+    "barrels": [
+      3,
+      0,
+      0,
+      -3,
+      0,
+      0
+    ]
+  },
+  "shootCone": 8,
+
+  "consumes": {
+    "power": 2.5,
+    "coolant": {
+      "amount": 0.15,
+      "maxTemp": 1.2,
+      "booster": 0.6
+    }
+  },
+
+  "drawer": {
+    "type": "DrawTurret",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-cover-right",
+        "mirror": false,
+        "under": false,
+        "outline": true,
+        "moveX": 4,
+        "moveY": 0,
+        "moveRot": 0,
+        "progress": {
+          "type": "warmup",
+          "reload": 0.6
+        }
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-cover-left",
+        "mirror": false,
+        "under": false,
+        "outline": true,
+        "moveX": -4,
+        "moveY": 0,
+        "moveRot": 0,
+        "progress": {
+          "type": "warmup",
+          "reload": 0.6
+        }
+      }
+    ]
+  },
+
+  "shootType": {
+    "type": "LaserBulletType",
+    "damage": 200,
+    "length": 240,
+    "width": 9,
+    "sideWidth": 4,
+    "sideLength": 24,
+    "pierce": true,
+    "pierceCap": 6,
+    "status": "sapped",
+    "statusDuration": 180,
+    "colors": [ "9B89FFff", "B388FFff", "ffffffff" ],
+    "shootEffect": "lancerLaserShoot",
+    "smokeEffect": "lancerLaserShootSmoke",
+    "hitEffect": "hitLaser",
+    "despawnEffect": "none"
+  },
+
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 70
+    },
+    {
+      "item": "star-iron",
+      "amount": 45
+    },
+    {
+      "item": "star-glass",
+      "amount": 25
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ]
+
+  /*"research": {
+    "parent": "xing-lie",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": ""
+      }
+    ]
+  }*/
+}

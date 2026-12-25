@@ -1,0 +1,202 @@
+{
+  "type": "ItemTurret",
+  "name": "fei-huang",
+  "localizedName": "飞蝗",
+  "description": "重型防空切割炮。开火时装甲向前展开，发射极速旋转的巨型光刃，穿透一切敌机并抛射致命碎刃。",
+  "size": 2,
+  "health": 1400,
+  "armor": 4,
+  "category": "turret",
+  "range": 260,
+  "reload": 150,
+  "shots": 1,
+  "rotateSpeed": 10,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootLaser",
+  "heatColor": "9B89FFff",
+  "recoil": 5,
+  "maxAmmo": 80,
+  "shootCone": 360,
+  "top": true,
+  "consumes": {
+    "coolant": {
+      "type": "ConsumeCoolant",
+      "amount": 0.2,
+      "optional": true
+    }
+  },
+  "icon": "fei-huang-preview",
+  "drawer": {
+
+      
+        "type": "DrawTurret",
+        "parts": [
+          // 👇 左侧盖板：遇敌向外滑开并旋转
+          {
+            "type": "RegionPart",
+            "suffix": "-plate-left",
+            "progress": "warmup", // 👈 核心：恢复为遇敌展开
+            "moveX": -1.5, // 向左滑开
+            "moveY": 1, // 微微向前
+            "moveRot": 8 // 向外翻转 8 度
+          },
+          // 👇 右侧盖板：遇敌向外滑开并旋转
+          {
+            "type": "RegionPart",
+            "suffix": "-plate-right",
+            "progress": "warmup",
+            "moveX": 1.5, // 向右滑开
+            "moveY": 1,
+            "moveRot": -8 // 向外翻转 8 度
+          }
+          // 👇 后盖板：向后滑开
+
+        ]
+      
+  },
+  "ammoTypes": {
+    "star-iron": {
+      "type": "BasicBulletType",
+      "width": 64,
+      "height": 6,
+      "speed": 6.0,
+      "lifetime": 40,
+      "damage": 200,
+      "spin": 45,
+      "pierce": true,
+      "pierceCap": -1,
+      "pierceDamageFactor": 1,
+      "lightColor": "FFD700ff",
+      "lightRadius": 30,
+      "intervalBullets": 2,
+      "interval": 4,
+      "intervalRandomSpread": 360,
+      "intervalBullet": {
+        "type": "BasicBulletType",
+        "layer": 110,
+        "keepVelocity": false,
+        "width": 24,
+        "height": 4,
+        "spin": 50,
+        "speed": 2.0,
+        "lifetime": 20,
+        "damage": 10,
+        "lightColor": "FFD700ff",
+        "lightRadius": 8,
+        "frontColor": "FFD700ff",
+        "backColor": "DAA520ff",
+        "hitEffect": "hitBulletBig",
+        "smokeEffect": "none"
+      },
+      "frontColor": "FFD700ff",
+      "backColor": "DAA520ff",
+      "hitEffect": "hitBulletBig",
+      "smokeEffect": "none",
+      "ammoMultiplier": 4
+    },
+    "silicon": {
+      "type": "BasicBulletType",
+      "width": 64,
+      "height": 6,
+      "speed": 8.0,
+      "lifetime": 32,
+      "damage": 140,
+      "spin": 50,
+      "pierce": true,
+      "pierceCap": -1,
+      "pierceDamageFactor": 1,
+      "lightColor": "FFFFFFff",
+      "lightRadius": 25,
+      "intervalBullets": 1,
+      "interval": 4,
+      "intervalRandomSpread": 360,
+      "intervalBullet": {
+        "type": "BasicBulletType",
+        "layer": 110,
+        "keepVelocity": false,
+        "width": 20,
+        "height": 4,
+        "spin": 50,
+        "speed": 2.5,
+        "lifetime": 15,
+        "damage": 8,
+        "lightColor": "FFFFFFff",
+        "lightRadius": 5,
+        "frontColor": "FFFFFFff",
+        "backColor": "C0C0C0ff",
+        "hitEffect": "hitBulletBig",
+        "smokeEffect": "none"
+      },
+      "frontColor": "FFFFFFff",
+      "backColor": "C0C0C0ff",
+      "hitEffect": "hitBulletBig",
+      "smokeEffect": "none",
+      "ammoMultiplier": 6
+    },
+    "glow-alloy": {
+      "type": "BasicBulletType",
+      "width": 64,
+      "height": 6,
+      "speed": 5.0,
+      "lifetime": 50,
+      "damage": 350,
+      "spin": 45,
+      "pierce": true,
+      "pierceCap": -1,
+      "pierceDamageFactor": 1,
+      "lightColor": "9B89FFff",
+      "lightRadius": 35,
+      "intervalBullets": 3,
+      "interval": 4,
+      "intervalRandomSpread": 360,
+      "intervalBullet": {
+        "type": "BasicBulletType",
+        "layer": 110,
+        "keepVelocity": false,
+        "width": 24,
+        "height": 4,
+        "spin": 50,
+        "speed": 2.0,
+        "lifetime": 25,
+        "damage": 15,
+        "lightColor": "9B89FFff",
+        "lightRadius": 8,
+        "frontColor": "FFFFFFff",
+        "backColor": "9B89FFff",
+        "hitEffect": "hitBulletBig",
+        "smokeEffect": "none"
+      },
+      "frontColor": "FFFFFFff",
+      "backColor": "9B89FFff",
+      "hitEffect": "hitBulletBig",
+      "smokeEffect": "none",
+      "ammoMultiplier": 8
+    }
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 80
+    },
+    {
+      "item": "star-iron",
+      "amount": 50
+    },
+    {
+      "item": "star-glass",
+      "amount": 30
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-guard",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "twin-ridges"
+      }
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "glow-generator",
+  "localizedName": "辉光发电机",
+  "description": "燃烧辉光煤块高效发电。",
+  "size": 2,
+  "health": 800,
+  "armor": 3,
+  "category": "power",
+  "outputsPower": true,
+  "hasPower": true,
+  "itemDuration": 80,
+  "powerProduction": 3.5,
+  "flameColor": "7B68EEff",
+  "generateEffect": "burning",
+  "hideDatabase": false,
+  "consumes": {
+    "item": "glow-coal"
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 40
+    },
+   
+    {
+      "item": "glow-coal",
+      "amount": 20
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  },
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawWarmupRegion",
+        "suffix": "-top",
+        "color": "ffffffff"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "suffix": "-heat",
+        "color": "FF6600ff",
+        "alpha": 0.8,
+        "blending": "additive"
+      }
+    ]
+  }
+}

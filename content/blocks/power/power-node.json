@@ -1,0 +1,32 @@
+{
+  "type": "PowerNode",
+  "name": "power-node",
+  "localizedName": "电力节点",
+  "description": "传输电力的基础节点。",
+  "size": 1,
+  "health": 60,
+  "category": "power",
+  "maxNodes": 10,
+  "laserRange": 8,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 3
+    },
+    {
+      "item": "quartz",
+      "amount": 5
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": ["wei-boland"],
+  "research": {
+    "parent": "glow-generator",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "type": "SectorPreset",
+  "name": "twin-ridges",
+  "localizedName": "双丘岭",
+  "description": "被深谷与河网分割的双核心阵地。在 10 单位人口限制下，抵御来自左上与右下两路的交叉火力打击。",
+  "planet": "wei-boland",
+  "sector": 102,
+  "difficulty": 4,
+
+  // 👇 纯防守胜利条件（设 15 波，你可以改成 20）
+  
+  "isLastSector": false,
+
+  // 👇 规则限制
+  "rules": {
+    "ambientLight": 0.9, // 正常光照，没有夜岗那么黑
+    "hiddenItems": [
+      "copper",
+      "lead",
+      "metaglass",
+      "graphite",
+      "sand",
+      "coal",
+      "titanium",
+      "thorium",
+      "scrap",
+      "plastanium",
+      "phase-fabric",
+      "surge-alloy",
+      "spore-pod",
+      "blast-compound",
+      "pyratite"
+    ]
+  },
+
+  // 👇 科技树解锁条件
+  "research": {
+    "parent": "sand-shore",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sand-shore"
+      } // 打完沙岸解锁
+    ]
+  },
+
+  "icon": "sector-twin-ridges",
+  "showSectorLanding": true,
+  "allowLaunchLoadout": true,
+  "alwaysUnlocked": false
+}

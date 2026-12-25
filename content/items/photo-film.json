@@ -1,0 +1,20 @@
+{
+  "type": "Item",
+  "name": "photo-film",
+  "localizedName": "光敏薄膜",
+  "description": "由光子苔藓和硅合成的感光材料，用于太阳能设备和高级建筑。",
+  "color": "90EE90",
+  "hardness": 1,
+  "cost": 2,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "photon-moss",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

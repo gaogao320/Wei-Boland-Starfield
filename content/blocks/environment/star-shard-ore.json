@@ -1,0 +1,16 @@
+
+  {
+    "type": "OreBlock",
+    "name": "star-ore",
+    "localizedName": "星辉矿石",
+    "itemDrop": "star-shard",
+    "variants": 3,
+    "oreDefault": true,
+    "oreThreshold": 0.5,
+    "oreScale": 3,
+    "useColor": true,
+    "wallOre": false,
+    "playerUnmineable": false,
+    "alwaysUnlocked": true,
+    "shownPlanets": [ "wei-boland" ]
+  }

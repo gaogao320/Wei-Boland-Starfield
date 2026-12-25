@@ -1,0 +1,51 @@
+{
+  "type": "SectorPreset",
+  "name": "sand-shore",
+  "localizedName": "沙岸",
+  "description": "远古植物文明的飞船坠毁地。水资源丰富，但地形被深水分割。在 10 单位人口限制下，防守 20 波敌军，并摧毁敌方指挥核心。",
+  "planet": "wei-boland",
+  "sector": 2,
+  "difficulty": 6,
+  "winWave": 20,
+  "captureWave": 20,
+  "attackAfterWaves": true,
+  "isLastSector": false,
+  "icon": "sector-sand-shore",
+  "showSectorLanding": true,
+  "allowLaunchLoadout": true,
+  "rules": {
+    
+    "ambientLight": 0.8,
+    "hiddenItems": [
+      "copper",
+      "lead",
+      "metaglass",
+      "graphite",
+      "sand",
+      "coal",
+      "titanium",
+      "thorium",
+      "scrap",
+      "plastanium",
+      "phase-fabric",
+      "surge-alloy",
+      "spore-pod",
+      "blast-compound",
+      "pyratite"
+    ]
+  },
+  "research": {
+    "parent": "night-ridge",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "night-ridge"
+      },
+      {
+        "type": "SectorComplete",
+        "preset": "outpost"
+      }
+    ]
+  },
+  "alwaysUnlocked": false
+}

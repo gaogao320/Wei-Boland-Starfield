@@ -1,0 +1,22 @@
+{
+  "type": "Wall",
+  "name": "composite-iron-wall",
+  "localizedName": "星辉复合铁墙",
+  "description": "结合了高密度合金与吸能晶格的终极防御工事。拥有极高的血量，且完全免疫激光穿透。",
+  "health": 6500,
+  "size": 2,
+  "armor": 16,
+  "absorbLasers": true,
+  "category": "defense",
+  "requirements": [
+    { "item": "star-shard", "amount": 30 },
+    { "item": "star-iron", "amount": 10 },
+    { "item": "glow-alloy", "amount": 10 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "iron-wall-large",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

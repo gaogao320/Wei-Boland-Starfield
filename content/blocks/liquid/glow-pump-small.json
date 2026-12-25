@@ -1,0 +1,40 @@
+{
+  "type": "Pump",
+  "name": "glow-pump-small",
+  "localizedName": "小型辉光抽水机",
+  "description": "抽取晶化水的小型泵。",
+  "size": 2,
+  "health": 160,
+  "category": "liquid",
+  "pumpAmount": 0.15,
+  "placeableLiquid": true,
+  "placeableOn": true,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 25
+    },
+    {
+      "item": "star-iron",
+      "amount": 15
+    },
+    {
+      "item": "star-glass",
+      "amount": 10
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  },
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquid": "crystal-water"
+}

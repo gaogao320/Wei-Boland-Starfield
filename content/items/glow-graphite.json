@@ -1,0 +1,21 @@
+{
+  "type": "Item",
+  "name": "glow-graphite",
+  "localizedName": "辉光石墨",
+  "description": "由辉光煤块压缩而成的高纯碳材料，导电性极佳。",
+  "color": "6A3A6A",
+  "flammability": 0.8,
+  "hardness": 2,
+  "cost": 2,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-coal",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

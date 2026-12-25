@@ -1,0 +1,55 @@
+{
+  "type": "Reconstructor",
+  "name": "t2-scout-reconstructor",
+  "localizedName": "T2侦察机升级厂",
+  "description": "将T1侦察机升级为高阶的T2侦察机，以获得更强的视野和机动性。",
+  "size": 3,
+  "health": 600,
+  "armor": 3,
+  "category": "units",
+  "constructTime": 1800,
+  "consumes": {
+    "power": 2.0,
+    "items": {
+      "items": [
+        {
+          "item": "star-shard",
+          "amount": 30
+        },
+        {
+          "item": "silicon",
+          "amount": 20
+        }
+      ]
+    }
+  },
+  "upgrades": [
+    [ "ji-ying", "zhui-feng" ],
+    [ "scout", "glow-scout" ]
+  ],
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 80
+    },
+    {
+      "item": "star-iron",
+      "amount": 60
+    },
+    {
+      "item": "star-glass",
+      "amount": 30
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "scout-factory",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "twin-ridges"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "type": "CoreBlock",
+  "name": "source-core",
+  "localizedName": "源核",
+  "description": "星域开发局的 2 代终极指挥枢纽。拥有极其庞大的物资存储能力，并提供核心建造无人机。",
+  "size": 4,
+  "health": 12000,
+  "itemCapacity": 15000,
+  "unitCapModifier": 12,
+  "unitType": "beta",
+  "category": "effect",
+  "buildVisibility": "shown",
+  "alwaysUnlocked": false,
+  "requirements": [
+    { "item": "star-shard", "amount":2000 },
+    { "item": "star-iron", "amount": 1500 },
+    { "item": "glow-alloy", "amount": 1000 },
+    { "item": "star-glass", "amount": 500 }
+  ],
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      { "type": "OnSector", "preset": "twin-ridges" }
+    ]
+  }
+}

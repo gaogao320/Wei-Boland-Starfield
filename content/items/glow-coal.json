@@ -1,0 +1,17 @@
+{
+  "type": "Item",
+  "name": "glow-coal",
+  "localizedName": "辉光煤块",
+  "description": "蕴含极高能量的煤矿。极易燃烧且在受击时会发生剧烈爆炸。",
+  "color": "8B0000",
+  "flammability": 1.5,
+  "explosiveness": 0.6,
+  "hardness": 1,
+  "cost": 1,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-shard",
+    "name": "glow-coal"
+  }
+}

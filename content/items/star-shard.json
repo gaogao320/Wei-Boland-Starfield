@@ -1,0 +1,16 @@
+
+  {
+    "type": "Item",
+    "name": "star-shard",
+    "localizedName": "星辉碎晶",
+    "description": "炜博兰星域最常见的能量晶体。",
+    "color": "7B68EE",
+    "hardness": 2,
+    "cost": 1,
+    "alwaysUnlocked": false,
+    "shownPlanets": [ "wei-boland" ],
+    "research": {
+      "parent": "glow-core",
+      "name": "star-shard"
+    }
+  }

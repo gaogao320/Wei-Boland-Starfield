@@ -1,0 +1,46 @@
+{
+  "type": "GenericCrafter",
+  "name": "coal-compressor",
+  "localizedName": "褐煤压缩机",
+  "description": "将辉光煤块压缩成辉光石墨，用于高级冶炼。",
+  "size": 2,
+  "health": 600,
+  "category": "crafting",
+  "craftTime": 60,
+  "consumes": {
+    "items": {
+      "items": [
+        {
+          "item": "glow-coal",
+          "amount": 2
+        }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "glow-graphite",
+    "amount": 1
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 40
+    },
+    {
+      "item": "star-iron",
+      "amount": 20
+    }
+  ],
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "OreBlock",
+  "name": "quartz-wall-ore",
+  "localizedName": "石英墙矿",
+  "description": "石英的天然矿脉，以墙体形式存在。",
+  "itemDrop": "quartz",
+  "wallOre": true,
+  "variants": 3,
+  "oreDefault": false,
+  "oreThreshold": 0.6,
+  "oreScale": 3,
+  "playerUnmineable": false,
+  "alwaysUnlocked": true,
+  "shownPlanets": [ "wei-boland" ]
+}

@@ -1,0 +1,38 @@
+{
+  "type": "StackConveyor",
+  "name": "mass-conveyor",
+  "localizedName": "集装传送带",
+  "description": "重装堆叠传送带。将物品打包成堆进行高速运输，拥有极高的吞吐量。",
+  "size": 1,
+  "health": 180,
+  "category": "distribution",
+  "speed": 0.1,
+  "itemCapacity": 12,
+  "recharge": 5,
+  "outputRouter": true,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 6
+    },
+    {
+      "item": "star-iron",
+      "amount": 4
+    },
+    {
+      "item": "glow-alloy",
+      "amount": 2
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-conveyor",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "twin-ridges"
+      }
+    ]
+  }
+}

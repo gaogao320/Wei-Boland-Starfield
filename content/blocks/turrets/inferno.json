@@ -1,0 +1,130 @@
+{
+  "type": "ItemTurret",
+  "name": "inferno",
+  "localizedName": "焚风",
+  "description": "近程火焰炮台，喷射高温火焰点燃敌人，伤害高于原版火焰炮台。",
+  "size": 1,
+  "health": 400,
+  "armor": 2,
+  "category": "turret",
+  "outlineColor": "2d2f39",
+  "outlineRadius": 2,
+  "range": 90,
+  "trackingRange": 100,
+  "reload": 0.01,
+  "shots": 1,
+  "inaccuracy": 4,
+  "shootCone": 30,
+  "rotateSpeed": 8,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootFlame",
+  "heatColor": "ff6600ff",
+  "cooldownTime": 60,
+  "recoil": 1,
+  "shake": 1,
+  "ammoUseEffect": "none",
+  "maxAmmo": 40,
+  "consumes": {
+    "coolant": {
+      "type": "ConsumeCoolant",
+      "amount": 0.1,
+      "optional": true
+    }
+  },
+  "ammoTypes": {
+    "glow-coal": {
+      "type": "BasicBulletType",
+      "damage": 3,
+      "speed": 4,
+      "lifetime": 5,
+      "width": 6,
+      "height": 6,
+      "frontColor": "FF6600ff",
+      "backColor": "FF0000ff",
+      "hitColor": "FFAA00ff",
+      "shootEffect": "shootSmallFlame",
+      "smokeEffect": "none",
+      "hitEffect": "hitFlameSmall",
+      "despawnEffect": "none",
+      "incendChance": 1,
+      "incendAmount": 1,
+      "incendSpread": 3,
+      "status": "burning",
+      "statusDuration": 180,
+      "pierce": true,
+      "pierceCap": 3,
+      "pierceArmor": true,
+      "ammoMultiplier": 4
+    },
+    "glow-graphite": {
+      "type": "BasicBulletType",
+      "damage": 5,
+      "speed": 5,
+      "lifetime": 12,
+      "width": 7,
+      "height": 7,
+      "frontColor": "FF8800ff",
+      "backColor": "FF0000ff",
+      "hitColor": "FFCC00ff",
+      "shootEffect": "shootSmallFlame",
+      "smokeEffect": "none",
+      "hitEffect": "hitFlameSmall",
+      "despawnEffect": "none",
+      "incendChance": 1,
+      "incendAmount": 2,
+      "incendSpread": 5,
+      "status": "burning",
+      "statusDuration": 300,
+      "pierce": true,
+      "pierceCap": 4,
+      "pierceArmor": true,
+      "ammoMultiplier": 6
+    },
+    "blast-crystal": {
+      "type": "BasicBulletType",
+      "damage": 10,
+      "speed": 5.5,
+      "lifetime": 12,
+      "width": 8,
+      "height": 8,
+      "frontColor": "9B89FFff",
+      "backColor": "FF0000ff",
+      "hitColor": "FFFFFFff",
+      "shootEffect": "shootSmallFlame",
+      "smokeEffect": "none",
+      "hitEffect": "hitFlameSmall",
+      "despawnEffect": "none",
+      "incendChance": 1,
+      "incendAmount": 3,
+      "incendSpread": 6,
+      "status": "melting",
+      "statusDuration": 300,
+      "pierce": true,
+      "pierceCap": 5,
+      "pierceArmor": true,
+      "ammoMultiplier": 3
+    }
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 40
+    },
+    {
+      "item": "star-iron",
+      "amount": 20
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-guard",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

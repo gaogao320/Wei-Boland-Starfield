@@ -1,0 +1,67 @@
+{
+  "type": "GenericCrafter",
+  "name": "film-fabricator",
+  "localizedName": "薄膜编织机",
+  "size": 2,
+  "category": "crafting",
+  "craftTime": 80,
+  "consumes": {
+    "power": 1,
+    "items": {
+      "items": [
+        {
+          "item": "photon-moss",
+          "amount": 2
+        },
+        {
+          "item": "silicon",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "photo-film",
+    "amount": 1
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 60
+    },
+    {
+      "item": "star-glass",
+      "amount": 30
+    }
+  ],
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  /*"drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawFrames",
+        "frames": 4,
+        "interval": 8,
+        "sine": true,
+        "regions": [
+          "film-fabricator1",
+          "film-fabricator2",
+          "film-fabricator3",
+          "film-fabricator4"
+        ]
+      }
+    ]
+  },*/
+  "research": {
+    "parent": "coal-compresser",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

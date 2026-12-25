@@ -1,0 +1,161 @@
+{
+  "type": "missile",
+  "template": "MissileUnitType",
+  "lifetime": 6,
+  "flying": true,
+  "isEnemy": false,
+  "hittable": false,
+  "drawBody": false,
+  "drawCell": false,
+  "drawSoftShadow": false,
+  "physics": false,
+  "wobble": false,
+  "targetable": false,
+  "health": 100,
+  "armor": 0,
+  "rotateSpeed": 0,
+  "speed": 0,
+  "drag": 1,
+  "accel": 1,
+  "engineSize": 0,
+  "immunities": [ "blasted" ],
+  "alwaysUnlocked": true,
+  "drawShields": false,
+  "deathShake": 1,
+  "lightColor": "9B89FF",
+  "lightRadius": 4,
+  "loopSound": "none",
+  "hidden": true,
+
+  "weapons": [
+    {
+      "mirror": false,
+      "controllable": false,
+      "shootOnDeath": true,
+      "baseRotation": 180,
+      "x": 0,
+      "y": 0,
+      "shootY": 0,
+      "shootSound": "shootLaser",
+      "soundVolume": 0.4,
+      "autoTarget": false,
+      "reload": 1,
+      "shootCone": 360,
+      "rotate": true,
+      "rotateSpeed": 0,
+      "bullet": {
+        "type": "LaserBulletType",
+        "layer": 18,
+        "length": 240,
+        "width": 14,
+        "lifetime": 14,
+        "damage": 0,
+        "collides": false,
+        "hitEffect": "none",
+        "despawnEffect": "none",
+        "shootEffect": "none",
+        "smokeEffect": "none",
+        "sideLength": 28,
+        "sideWidth": 4,
+        "colors": [ "9B89FF50", "B388FFc0", "E0FFFFff" ]
+      }
+    },
+    {
+      "mirror": false,
+      "controllable": false,
+      "shootOnDeath": true,
+      "x": 0,
+      "y": 0,
+      "shootY": 0,
+      "shootSound": "none",
+      "autoTarget": false,
+      "reload": 1,
+      "shootCone": 360,
+      "bullet": {
+        "despawnUnit": "chuan-yun",
+        "despawnUnitRadius": 0,
+        "instantDisappear": true,
+        "speed": 0,
+        "shootEffect": {
+          "type": "MultiEffect",
+          "effects": [
+            {
+              "type": "RadialEffect",
+              "amount": 4,
+              "rotationOffset": 45,
+              "effect": {
+                "type": "ParticleEffect",
+                "particles": 1,
+                "length": 16,
+                "interp": "circleOut",
+                "colorFrom": "E0FFFFff",
+                "colorTo": "9B89FF00",
+                "sizeFrom": 52,
+                "sizeTo": 64,
+                "layer": 18,
+                "lightColor": "9B89FF",
+
+                "offset": 0,
+                "cone": 0,
+                "lifetime": 22
+              }
+            },
+            {
+              "type": "WaveEffect",
+              "lifetime": 18,
+              "sizeFrom": 0,
+              "sizeTo": 40,
+              "strokeFrom": 3,
+              "colorFrom": "E0FFFFcc",
+              "colorTo": "9B89FF00",
+              "sides": 6
+            },
+            {
+              "type": "ParticleEffect",
+              "particles": 10,
+              "lifetime": 18,
+              "sizeFrom": 4,
+              "sizeTo": 0,
+              "colorFrom": "E0FFFFff",
+              "colorTo": "9B89FF00",
+              "length": 26,
+              "cone": 360,
+              "layer": 18
+            }
+          ]
+        },
+        "hitEffect": "none",
+        "despawnEffect": "none",
+        "smokeEffect": "none"
+      }
+    }
+  ],
+
+  "deathExplosionEffect": {
+    "type": "MultiEffect",
+    "effects": [
+      {
+        "type": "WaveEffect",
+        "lifetime": 14,
+        "sizeFrom": 0,
+        "sizeTo": 42,
+        "strokeFrom": 2,
+        "colorFrom": "E0FFFFcc",
+        "colorTo": "9B89FF00",
+        "sides": 6
+      },
+      {
+        "type": "ParticleEffect",
+        "particles": 1,
+        "interp": "circleOut",
+        "colorFrom": "ffffff88",
+        "colorTo": "9B89FF00",
+        "sizeFrom": 70,
+        "sizeTo": 90,
+        "layer": 16,
+
+        "lifetime": 18
+      }
+    ]
+  }
+}

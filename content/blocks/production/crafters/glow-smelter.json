@@ -1,0 +1,64 @@
+{
+  "type": "GenericCrafter",
+  "name": "glow-smelter",
+  "localizedName": "辉光冶炼炉",
+  "description": "将星辉碎晶和辉光石墨冶炼成辉光合金，需要大量电力。",
+  "size": 2,
+  "health": 800,
+  "armor": 3,
+  "category": "crafting",
+  "craftTime": 90,
+  "consumes": {
+    "power": 1.5,
+    "items": {
+      "items": [
+        {
+          "item": "star-shard",
+          "amount": 4
+        },
+        {
+          "item": "glow-graphite",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "glow-alloy",
+    "amount": 2
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 60
+    },
+    {
+      "item": "star-iron",
+      "amount": 40
+    }
+   
+  ],
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawWarmupRegion",
+        "suffix": "-top",
+        "color": "ffffffff"
+      }
+    ]
+  },
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "coal-compresser",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

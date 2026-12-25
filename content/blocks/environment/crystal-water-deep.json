@@ -1,0 +1,19 @@
+{
+  "type": "Floor",
+  "name": "crystal-water-deep",
+  "localizedName": "晶化深水湾",
+  "description": "极深的晶化水域，陆地单位无法通行，但海军单位可以自由穿梭。",
+  "variants": 3,
+  "isLiquid": true,
+  "liquid": "crystal-water",
+  "liquidDrop": "crystal-water",
+
+  "drownTime": 120, // 👈 必须加这个！AI 发现踩上去会淹死，就会自动绕路
+
+  "placeableOn": false,
+  "allowRectanglePlacement": false,
+  "status": "wet",
+  "statusDuration": 120,
+  "alwaysUnlocked": true,
+  "shownPlanets": [ "wei-boland" ]
+}

@@ -1,0 +1,67 @@
+{
+  "type": "GenericCrafter",
+  "name": "moss-cultivator",
+  "localizedName": "苔藓培养器",
+  "description": "自动培养光子苔藓，消耗少量晶化水。",
+  "size": 2,
+  "hasLiquids": true,
+  "liquidCapacity": 30,
+  "health": 200,
+  "category": "production",
+  "craftTime": 120,
+  "consumes": {
+    "power": 0.5,
+    "liquid": {
+      "liquid": "crystal-water",
+      "amount": 0.1
+    }
+  },
+  "outputItem": {
+    "item": "photon-moss",
+    "amount": 1
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 50
+    },
+    {
+      "item": "star-iron",
+      "amount": 30
+    },
+    {
+      "item": "star-glass",
+      "amount": 20
+    }
+  ],
+  "drawer": {
+    "type": "DrawMulti",
+
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawCultivator",
+        "plantColor": "3CB371ff",
+        "plantColorLight": "90EE90ff",
+        "bottomColor": "2A1A3Aff"
+      },
+      {
+        "type": "DrawLiquidRegion",
+        "drawLiquid": "crystal-water",
+        "suffix": "-liquid"
+      }
+    ]
+  },
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "star-drill",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

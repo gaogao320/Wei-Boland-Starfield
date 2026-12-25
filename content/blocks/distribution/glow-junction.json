@@ -1,0 +1,13 @@
+{
+  "type": "Junction",
+  "name": "glow-junction",
+  "localizedName": "辉光交叉器",
+  "description": "允许两条传送带交叉而不混合物品。",
+  "size": 1,
+  "health": 60,
+  "requirements": [
+    { "item": "star-shard", "amount": 3 }
+  ],
+  "category": "distribution",
+  "research": "glow-conveyor"
+}

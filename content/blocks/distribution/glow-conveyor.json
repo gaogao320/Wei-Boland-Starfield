@@ -1,0 +1,17 @@
+{
+  "type": "Conveyor",
+  "name": "glow-conveyor",
+  "localizedName": "辉光传送带",
+  "description": "基础传送带，用于运输物品。",
+  "size": 1,
+  "health": 60,
+  "speed": 0.08,
+  "displayFlow": true,
+  "junctionReplacement": "glow-junction",
+  "bridgeReplacement": "glow-bridge",
+  "requirements": [
+    { "item": "star-shard", "amount": 2 }
+  ],
+  "category": "distribution",
+  "research": "glow-core"
+}

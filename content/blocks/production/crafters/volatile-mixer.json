@@ -1,0 +1,34 @@
+{
+  "type": "GenericCrafter",
+  "name": "volatile-mixer",
+  "localizedName": "爆燃混合器",
+  "description": "将星辉碎晶、辉光煤块与星尘砂砾在高温下混合，产出极不稳定的爆晶。",
+  "size": 2,
+  "health": 600,
+  "armor": 2,
+  "category": "crafting",
+  "craftTime": 60,
+  "hasPower": true,
+  "consumePower": 1.5,
+  "consumes": {
+    "items": {
+      "items": [
+        { "item": "star-shard", "amount": 2 },
+        { "item": "glow-coal", "amount": 2 },
+        { "item": "star-dust", "amount": 1 }
+      ]
+    }
+  },
+  "outputItem": { "item": "blast-crystal", "amount": 1 },
+  "requirements": [
+    { "item": "star-shard", "amount": 40 },
+    { "item": "star-iron", "amount": 30 },
+    { "item": "star-glass", "amount": 15 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": ["wei-boland"],
+  "research": {
+    "parent": "glow-smelter",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

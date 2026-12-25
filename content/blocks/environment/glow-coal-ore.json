@@ -1,0 +1,16 @@
+
+  {
+    "type": "OreBlock",
+    "name": "glow-coal-ore",
+    "localizedName": "煤矿石",
+    "itemDrop": "glow-coal",
+    "variants": 3,
+    "oreDefault": true,
+    "oreThreshold": 0.5,
+    "oreScale": 3,
+    "useColor": true,
+    "wallOre": false,
+    "playerUnmineable": false,
+    "alwaysUnlocked": true,
+    "shownPlanets": [ "wei-boland" ]
+  }

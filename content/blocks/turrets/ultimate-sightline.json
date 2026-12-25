@@ -1,0 +1,132 @@
+{
+  "type": "ItemTurret",
+  "name": "ultimate-sightline",
+  "localizedName": "视距轨道",
+  "description": "极其庞大的双管行星级轨道阵列。充能时展开遮天蔽日的双翼与巨型光环。",
+  "size": 10,
+  "health": 120000,
+  "armor": 25,
+  "range": 3000,
+  "reload": 7200,
+  "shots": 2,
+  "recoilTime": 240,
+  "hasPower": true,
+  "targetAir": true,
+  "targetGround": true,
+  "shootSound": "shootLaser",
+  "category": "turret",
+  "maxAmmo": 1000,
+  "ammoPerShot": 150,
+  "consumes": {
+    "power": 20.0,
+    "coolant": {
+      "type": "ConsumeCoolant",
+      "amount": 0.5,
+      "optional": true
+    }
+  },
+  "coolantMultiplier": 2.0,
+  "drawer": {
+    "type": "DrawTurret",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-halo",
+        "progress": "warmup",
+        "x": 0,
+        "y": -30,
+        "moveY": 20,
+        "moveRot": 720,
+        "color": "9B89FFff"
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-wing",
+        "progress": "warmup",
+        "mirror": true,
+        "x": 0,
+        "y": 0,
+        "moveX": 50,
+        "color": "FFFFFFff"
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-barrel",
+        "progress": "recoil",
+        "moveY": 10
+      }
+    ]
+  },
+  "ammoTypes": {
+    "glow-alloy": {
+      "type": "BasicBulletType",
+      "width": 48,
+      "height": 96,
+      "speed": 80,
+      "lifetime": 380,
+      "damage": 12000,
+      "splashDamage": 4000,
+      "splashDamageRadius": 100,
+      "pierce": true,
+      "pierceCap": -1,
+      "hitEffect": "massiveExplosion",
+      "despawnEffect": "massiveExplosion",
+      "shootEffect": "lancerLaserShoot",
+      "lightning": 8,
+      "lightningLength": 40,
+      "lightningColor": "9B89FFff",
+      "frontColor": "FFFFFFff",
+      "backColor": "9B89FFff",
+      "lightColor": "9B89FFff",
+      "ammoMultiplier": 1,
+      "trailLength": 160,
+      "trailWidth": 14,
+      "trailColor": "9B89FFff",
+      "trailEffect": "none",
+      "hitSize": 12
+    },
+    "blast-crystal": {
+      "type": "BasicBulletType",
+      "width": 48,
+      "height": 96,
+      "speed": 80,
+      "lifetime": 380,
+      "damage": 16000,
+      "splashDamage": 6000,
+      "splashDamageRadius": 140,
+      "pierce": true,
+      "pierceCap": -1,
+      "hitEffect": "massiveExplosion",
+      "despawnEffect": "massiveExplosion",
+      "shootEffect": "lancerLaserShoot",
+      "lightning": 10,
+      "lightningLength": 50,
+      "lightningColor": "FFA665ff",
+      "frontColor": "FFFFFFff",
+      "backColor": "FF4500ff",
+      "lightColor": "FF4500ff",
+      "ammoMultiplier": 1,
+      "trailLength": 160,
+      "trailWidth": 16,
+      "trailColor": "FF7733ff",
+      "trailEffect": "none",
+      "hitSize": 12
+    }
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 8000
+    },
+    {
+      "item": "star-iron",
+      "amount": 5000
+    },
+    {
+      "item": "star-glass",
+      "amount": 3000
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ]
+}

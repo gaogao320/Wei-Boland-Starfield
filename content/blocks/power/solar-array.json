@@ -1,0 +1,37 @@
+{
+  "type": "SolarGenerator",
+  "name": "solar-array",
+  "localizedName": "阵列光能板",
+  "description": "大型太阳能板阵列，发电量是普通太阳能板的三倍，无燃料消耗。",
+  "size": 2,
+  "health": 400,
+  "armor": 2,
+  "category": "power",
+  "powerProduction": 1.5,
+  "hideDatabase": false,
+  "requirements": [
+    {
+      "item": "photo-film",
+      "amount": 30
+    },
+    {
+      "item": "silicon",
+      "amount": 50
+    },
+    {
+      "item": "star-glass",
+      "amount": 40
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-generator",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

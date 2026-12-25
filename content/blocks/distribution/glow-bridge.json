@@ -1,0 +1,17 @@
+{
+  "type": "ItemBridge",
+  "name": "glow-bridge",
+  "localizedName": "辉光传送带桥",
+  "description": "跨越障碍物运输物品。",
+  "size": 1,
+  "health": 80,
+  "range": 6,
+  "transportTime": 4,
+  "laserColor": "7B68EE",
+  "bridgeWidth": 12,
+  "requirements": [
+    { "item": "star-shard", "amount": 8 }
+  ],
+  "category": "distribution",
+  "research": "glow-conveyor"
+}

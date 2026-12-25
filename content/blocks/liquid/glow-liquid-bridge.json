@@ -1,0 +1,34 @@
+{
+  "type": "LiquidBridge",
+  "name": "glow-liquid-bridge",
+  "localizedName": "辉光液体桥",
+  "description": "跨越障碍物输送液体。",
+  "size": 1,
+  "health": 80,
+  "range": 6,
+  "bridgeWidth": 11, // 默认通常是 8 左右，你可以加到 10 或 12
+  "transportTime": 4,
+  "liquidCapacity": 10,
+  "category": "liquid",
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 8
+    },
+    {
+      "item": "star-glass",
+      "amount": 3
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-conduit",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

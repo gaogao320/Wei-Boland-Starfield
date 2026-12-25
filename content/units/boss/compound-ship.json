@@ -1,0 +1,219 @@
+{
+  "type": "flying",
+  "name": "compound-ship",
+  "localizedName": "化合号",
+  "description": "Crux军团的终极护航舰。搭载阳电子轨道炮、多管化学键分子炮、高能裂解激光与离子闪电球阵列。",
+  "speed": 0.7,
+  "health": 400000,
+  "armor": 50,
+  "hitSize": 45,
+  "flying": true,
+  "drag": 0.04,
+  "accel": 0.05,
+  "engineOffset": 65,
+  "engineSize": 20,
+  "engineColor": "00FF88ff",
+  "lowAltitude": false,
+  "targetable": true,
+  "useUnitCap": false,
+  "isEnemy": true,
+
+  "abilities": [
+    {
+      "type": "ForceFieldAbility",
+      "radius": 140,
+      "regen": 1000,
+      "max": 200000,
+      "cooldown": 10800,
+      "color": "00FF88ff"
+    },
+    {
+      "type": "RepairFieldAbility",
+      "amount": 50,
+      "reload": 60,
+      "range": 180,
+      "healEffect": "healWave"
+    },
+    {
+      "type": "UnitSpawnAbility",
+      "unit": "chuan-yun",
+      "x": -35,
+      "y": 10,
+      "spawnTime": 1200
+    }
+  ],
+
+  "weapons": [
+    {
+      "name": "positron-railgun",
+      "localizedName": "阳电子轨道炮",
+      "x": 0,
+      "y": 65,
+      "reload": 300,
+      "shootSound": "shootLaser",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 30,
+      "mirror": false,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 40,
+        "lifetime": 60,
+        "damage": 120000,
+        "splashDamage": 30000,
+        "splashDamageRadius": 100,
+        "pierce": true,
+        "pierceCap": -1,
+        "frontColor": "FFFFFFff",
+        "backColor": "00FF88ff",
+        "lightColor": "00FF88ff",
+        "lightRadius": 60,
+        "trailLength": 120,
+        "trailWidth": 25,
+        "trailColor": "00FF88ff",
+        "hitEffect": "massiveExplosion",
+        "despawnEffect": "massiveExplosion"
+      }
+    },
+    {
+      "name": "forward-disintegrate-laser",
+      "localizedName": "前部裂解炮",
+      "x": 0,
+      "y": 55,
+      "reload": 10,
+      "shootSound": "beamMeltdown",
+      "targetAir": true,
+      "targetGround": true,
+      "shots": 2,
+      "alternate": true,
+      "rotate": true,
+      "shootCone": 30,
+      "bullet": {
+        "type": "ContinuousLaserBulletType",
+        "damage": 1500,
+        "length": 200,
+        "width": 12,
+        "lifetime": 10,
+        "colors": [ "00FF8800", "00FF88ff", "FFFFFFff" ],
+        "hitEffect": "hitLaser",
+        "smokeEffect": "none"
+      }
+    },
+    {
+      "name": "chemical-bond-side-cannon",
+      "localizedName": "侧翼化学键炮",
+      "x": 35,
+      "y": -20,
+      "reload": 30,
+      "shootSound": "shootMissile",
+      "mirror": true,
+      "rotate": true,
+      "shootCone": 360,
+      "shots": 2,
+      "alternate": true,
+      "targetAir": true,
+      "targetGround": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "sprite": "chemical-bond-bullet",
+        "speed": 8,
+        "lifetime": 45,
+        "damage": 1200,
+        "width": 32,
+        "height": 32,
+        "spin": 15,
+        "frontColor": "00FF88ff",
+        "backColor": "FFFFFFff",
+        "hitEffect": "blastExplosion"
+      }
+    },
+    {
+      "name": "heavy-laser",
+      "localizedName": "大型激光",
+      "x": 28,
+      "y": 40,
+      "reload": 100,
+      "shootSound": "beamMeltdown",
+      "mirror": true,
+      "rotate": true,
+      "shootCone": 360,
+      "shots": 2,
+      "targetAir": true,
+      "targetGround": true,
+      "bullet": {
+        "type": "LaserBulletType",
+        "damage": 4000,
+        "length": 250,
+        "width": 12,
+        "lifetime": 20,
+        "colors": [ "00FF8800", "00FF88ff", "FFFFFFff" ],
+        "hitEffect": "hitLaser"
+      }
+    },
+    {
+      "name": "repair-turret",
+      "localizedName": "建造维修炮",
+      "x": -20,
+      "y": 10,
+      "reload": 60,
+      "shootSound": "shoot",
+      "mirror": true,
+      "rotate": true,
+      "shootCone": 360,
+      "shots": 2,
+      "targetAir": false,
+      "targetGround": false,
+      "bullet": {
+        "type": "HealBulletType",
+        "speed": 6,
+        "lifetime": 40,
+        "healPercent": 5,
+        "width": 8,
+        "height": 8,
+        "frontColor": "00FF88ff",
+        "backColor": "FFFFFFff"
+      }
+    },
+    {
+      "name": "plasma-lightning-gun",
+      "localizedName": "离子闪电球炮",
+      "x": 48,
+      "y": -40,
+      "reload": 8,
+      "shootSound": "shoot",
+      "mirror": true,
+      "rotate": true,
+      "shootCone": 360,
+      "shots": 2,
+      "alternate": true,
+      "targetAir": true,
+      "targetGround": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 10,
+        "lifetime": 30,
+        "damage": 300,
+        "width": 18,
+        "height": 18,
+        "homingPower": 0.05,
+        "homingRange": 50,
+
+        "frontColor": "00BFFFFF",
+        "backColor": "0055FFFF",
+        "lightColor": "00BFFFFF",
+        "lightRadius": 25,
+
+        "lightning": 3,
+        "lightningLength": 12,
+        "lightningColor": "00BFFFFF",
+        "lightningDamage": 100,
+
+        "splashDamage": 200,
+        "splashDamageRadius": 32,
+
+        "hitEffect": "hitLaser",
+        "despawnEffect": "hitLaser"
+      }
+    }
+  ]
+}

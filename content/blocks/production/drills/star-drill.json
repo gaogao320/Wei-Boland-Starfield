@@ -1,0 +1,26 @@
+{
+  "type": "Drill",
+  "name": "star-drill",
+  "localizedName": "辉光钻头",
+  "description": "基础钻头，采集速度慢",
+  "size": 2,
+  "tier": 2,
+  "drillTime": 150,
+  "rotateSpeed": 3,
+  "warmupSpeed": 0.02,
+  "liquidBoostIntensity": 1.2,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 15
+    }
+  ],
+  "category": "production",
+  "alwaysUnlocked": false,
+  "research": {
+    "parent": "glow-core",
+    "name": "star-drill"
+  },
+  "result": "star-shard",
+  "blockFilter": [ "star-shard-ore" ]
+}

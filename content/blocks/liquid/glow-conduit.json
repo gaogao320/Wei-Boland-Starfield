@@ -1,0 +1,33 @@
+{
+  "type": "Conduit",
+  "name": "glow-conduit",
+  "localizedName": "辉光管道",
+  "description": "基础液体运输管道。",
+  "size": 1,
+  "health": 50,
+  "bridgeReplacement": "glow-liquid-bridge",
+  "liquidCapacity": 10,
+  "category": "liquid",
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 2
+    },
+    {
+      "item": "star-glass",
+      "amount": 1
+    }
+  ],
+
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-pump-small",
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "light-plateau"
+      }
+    ]
+  }
+}

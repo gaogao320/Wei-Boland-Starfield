@@ -1,0 +1,72 @@
+{
+  "type": "flying",
+  "name": "qing-niao",
+  "localizedName": "青鸟·补给机",
+  "description": "【T1 空军支援】全能战术工程机。可无视地形建造与维修，大范围治疗友军，搭载自卫导弹巢，并具备采矿能力。",
+  "speed":3.2,
+  "health": 650,
+  "armor": 3,
+  "hitSize": 12,
+  "flying": true,
+  "drag": 0.05,
+  "accel": 0.1,
+  "engineOffset": 8, // 👈 核心修改：数值减小，尾焰往前靠
+  "engineSize": 2.5,
+  "engineColor": "90EE90ff",
+
+  "buildSpeed": 1.0,
+  "buildRange": 150,
+
+  "mineTier": 2,
+  "mineSpeed": 1.5,
+  "mineRange": 70,
+  "itemCapacity": 40,
+
+  "abilities": [
+    {
+      "type": "RepairFieldAbility",
+      "amount": 6,
+      "reload": 60,
+      "range": 100,
+      "healEffect": "healWave"
+    },
+    {
+      "type": "ForceFieldAbility",
+      "radius": 30,
+      "regen": 2,
+      "max": 150,
+      "cooldown": 600,
+      "color": "90EE90ff"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "mono-missile",
+      "x": 0,
+      "y": -6,
+      "reload": 30,
+      "shootSound": "shootMissile",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 360,
+      "rotateSpeed": 8.0,
+      "inaccuracy": 5,
+      "bullet": {
+        "type": "MissileBulletType",
+        "damage": 15,
+        "speed": 5.5,
+        "lifetime": 35,
+        "width": 4,
+        "height": 8,
+        "homingPower": 0.08,
+        "homingRange": 80,
+        "splashDamage": 10,
+        "splashDamageRadius": 16,
+        "frontColor": "90EE90ff",
+        "backColor": "3CB371ff",
+        "smokeEffect": "shootSmallSmoke",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ]
+}

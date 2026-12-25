@@ -1,0 +1,13 @@
+{
+  "type": "OverflowGate",
+  "name": "glow-overflow-gate",
+  "localizedName": "辉光溢流门",
+  "description": "优先将物品向前输送，前方堵塞时向侧面溢出。",
+  "size": 1,
+  "health": 80,
+  "requirements": [
+    { "item": "star-shard", "amount": 4 }
+  ],
+  "category": "distribution",
+  "research": "glow-router"
+}

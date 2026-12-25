@@ -1,0 +1,15 @@
+{
+  "type": "OreBlock",
+  "name": "star-dust-ore",
+  "localizedName": "星尘矿石",
+  "itemDrop": "star-dust",
+  "variants": 0,
+  "oreDefault": true,
+  "oreThreshold": 0.5,
+  "oreScale": 3,
+  "useColor": true,
+  "wallOre": false,
+  "playerUnmineable": false,
+  "alwaysUnlocked": true,
+  "shownPlanets": [ "wei-boland" ]
+}

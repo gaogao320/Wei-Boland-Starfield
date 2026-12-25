@@ -1,0 +1,23 @@
+{
+  "type": "Wall",
+  "name": "glow-wall",
+  "localizedName": "星辉墙",
+  "description": "保护己方建筑，挡下敌方炮弹，相比星辉墙拥有更高血量。",
+  "health": 600,
+  "size": 1,
+  "breakSound": "boom",
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 6
+    }
+  ],
+  "research": {
+    "parent": "glow-core",
+    "name": "glow-wall",
+    "cost": 2
+  },
+  "category": "defense",
+  "researchCostMultiplier": 0.3,
+  "buildable":false
+}

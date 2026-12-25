@@ -1,0 +1,20 @@
+{
+  "type": "Wall",
+  "name": "alloy-wall",
+  "localizedName": "星辉合金墙",
+  "description": "高密度的重型装甲墙，拥有极高的生命值与护甲。",
+  "health": 2500,
+  "size": 1,
+  "armor": 15,
+  "category": "defense",
+  "requirements": [
+    { "item": "star-shard", "amount": 10 },
+    { "item": "glow-alloy", "amount": 5}
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-wall",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

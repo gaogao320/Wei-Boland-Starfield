@@ -1,0 +1,76 @@
+{
+  "type": "ConsumeGenerator",
+  "name": "turbine-generator",
+  "localizedName": "涡轮发电机",
+  "description": "大型流体驱动发电机。可消耗辉光煤块或爆晶发电。启动时核心会亮起耀眼的光芒。",
+  "size": 3,
+  "health": 1500,
+  "armor": 4,
+  "category": "power",
+  "hasPower": true,
+  "outputsPower": true,
+  "powerProduction": 20.0,
+  "itemDuration": 120,
+  "hasLiquids": true,
+  "liquidCapacity": 60,
+  "itemCapacity": 20,
+  "consumes": {
+    "itemExplosive": {
+      "minExplosiveness": 0.5
+    },
+    "liquids": [ "crystal-water/0.3" ]
+  },
+  "itemDurationMultipliers": {
+    "glow-coal": 1.0,
+    "blast-crystal": 3.0
+  },
+
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-background"
+      },
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawGlowRegion",
+        "suffix": "-glow",
+        "color": "FFA665ff",
+        "alpha": 0.8,
+        "blending": "additive"
+      },
+      {
+        "type": "DrawWarmupRegion",
+        "suffix": "-top",
+        "color": "ffffffff"
+      }
+    ]
+  },
+
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 120
+    },
+    {
+      "item": "star-iron",
+      "amount": 100
+    },
+    {
+      "item": "star-glass",
+      "amount": 60
+    }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-generator",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "twin-ridges"
+      }
+    ]
+  }
+}

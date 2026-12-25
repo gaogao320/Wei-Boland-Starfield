@@ -1,0 +1,14 @@
+{
+  "type": "Sorter",
+  "name": "glow-sorter",
+  "localizedName": "辉光分类器",
+  "description": "只允许指定物品通过，其他物品转向侧面。",
+  "size": 1,
+  "health": 60,
+  "requirements": [
+    { "item": "star-shard", "amount": 4 }
+  ],
+  "category": "distribution",
+  "configurable": true,
+  "research": "glow-router"
+}

@@ -1,0 +1,45 @@
+{
+  "type": "flying",
+  "name": "star-core-scout",
+  "localizedName": "星核侦察机",
+  "description": "搭载星核科技的顶级飞行侦察单位，火力与生存能力大幅提升。",
+  "health": 600,
+  "speed": 2.6,
+  "armor": 4,
+  "flying": true,
+  // --- 引擎循环音效（给T3单位增加高级感）---
+  "loopSound": "ve-loop-hover", // 替换为你的悬浮引擎音效名
+  "loopSoundVolume": 0.5, // 引擎音效音量 (0.0 - 1.0)
+
+  // --- 死亡音效 ---
+  "deathSound": "ve-unit-death", // 替换为你的单位爆炸/死亡音效名
+  "research": {
+    "parent": "glow-scout",
+    "name": "star-core-scout",
+    "cost": 120
+  },
+  "weapons": [
+    {
+      "name": "star-core-scout-weapon",
+      "length": 2.0,
+      "reload": 14,
+
+      // --- 开火音效（核心修改）---
+      "shootSound": "bangClassic", // 替换为你的VE开火音效名
+      "shootSoundVolume": 0.8, // 开火音量，调大一点显得有威力
+
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 28,
+        "speed": 6,
+        "lifetime": 55,
+        "frontColor": "FFD700",
+        "backColor": "8B0000",
+        "hitEffect": "hitBulletBig",
+        "shootEffect": "shootSmall",
+        "pierce": true
+      }
+    }
+  ],
+  "canDrown": false
+}

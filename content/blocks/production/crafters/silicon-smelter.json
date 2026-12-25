@@ -1,0 +1,62 @@
+{
+  "type": "GenericCrafter",
+  "name": "silicon-smelter",
+  "localizedName": "硅冶炼炉",
+  "description": "将星尘砂砾和辉光煤块冶炼成硅，用于电子元件。",
+  "size": 2,
+  "health": 600,
+  "category": "crafting",
+  "craftTime": 40,
+  "consumes": {
+    "power": 1.5,
+    "items": {
+      "items": [
+        {
+          "item": "star-dust",
+          "amount": 2
+        },
+        {
+          "item": "glow-coal",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "outputItem": {
+    "item": "silicon",
+    "amount": 1
+  },
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 40
+    },
+    {
+      "item": "star-iron",
+      "amount": 20
+    }
+  ],
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      {
+        "type": "DrawWarmupRegion",
+        "suffix": "-top",
+        "color": "ffffffff"
+      }
+    ]
+  },
+  "alwaysUnlocked": false,
+  "hideDatabase": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-smelter",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

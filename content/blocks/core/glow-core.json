@@ -1,0 +1,25 @@
+{
+  "type": "CoreBlock",
+  "name": "glow-core",
+  "localizedName": "辉核",
+  "description": "星域开发局的 1 代终极指挥枢纽。拥有极其庞大的物资存储能力，并提供核心建造无人机。",
+  "size": 3,
+  "health": 3000,
+  "itemCapacity": 4000,
+  "unitCapModifier": 16,
+  "unitType": "alpha",
+  "buildVisibility": "shown",
+  "alwaysUnlocked": true,
+  "category": "effect",
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 2000
+    }
+  ],
+  "research": {
+    "root": true,
+    "name": "wei-boland-tech",
+    "planet": "wei-boland"
+  }
+}

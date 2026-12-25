@@ -1,0 +1,103 @@
+{
+  "type": "mech",
+  "name": "tan-lang-burner",
+  "localizedName": "贪狼·焚天炮",
+  "description": "【T2 陆军战门】重型双管液体抛射机甲。左炮抛洒紫黑石油液滴，右炮抛洒致命熔岩液滴。背部搭载360度追踪导弹巢。",
+  "speed": 1.2,
+  "health": 3400,
+  "armor": 5,
+  "hitSize": 12,
+  "drag": 0.2,
+  "flying": false,
+  "weapons": [
+    {
+      "name": "oil-cannon-left",
+      "x": -10,
+      "y": 0,
+      "reload": 4,
+      "shootSound": "shootLiquid",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 30,
+      "inaccuracy": 6,
+      "mirror": false,
+      "shoot": {
+        "shots": 3,
+        "shotDelay": 1
+      },
+      "bullet": {
+        "type": "LiquidBulletType",
+        "liquid": "oil",
+        "damage": 4,
+        "speed": 4.0,
+        "lifetime": 35,
+        "puddleSize": 8,
+        "status": "tarred",
+        "statusDuration": 120,
+        "hitEffect": "none",
+        "despawnEffect": "none",
+        "smokeEffect": "none"
+      }
+    },
+    {
+      "name": "lava-cannon-right",
+      "x": 10,
+      "y": 0,
+      "reload": 5,
+      "shootSound": "shootLiquid",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 30,
+      "inaccuracy": 8,
+      "mirror": false,
+      "shoot": {
+        "shots": 3,
+        "shotDelay": 1
+      },
+      "bullet": {
+        "type": "LiquidBulletType",
+        "liquid": "slag",
+        "damage": 10,
+        "speed": 3.5,
+        "lifetime": 40,
+        "puddleSize": 10,
+        "incendChance": 0.4,
+        "incendAmount": 1,
+        "incendSpread": 3,
+        "status": "melting",
+        "statusDuration": 180,
+        "hitEffect": "none",
+        "despawnEffect": "none",
+        "smokeEffect": "none"
+      }
+    },
+    {
+      "name": "self-defense-missile",
+      "x": 0,
+      "y": 2,
+      "reload": 8,
+      "shootSound": "shootMissile",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 360,
+      "rotateSpeed": 10.0,
+      "mirror": false,
+      "bullet": {
+        "type": "MissileBulletType",
+        "damage": 50,
+        "speed": 6,
+        "lifetime": 30,
+        "width": 4,
+        "height": 6,
+        "homingPower": 0.15,
+        "homingRange": 100,
+        "splashDamage": 10,
+        "splashDamageRadius": 16,
+        "frontColor": "FFA665ff",
+        "backColor": "d06b53ff",
+        "smokeEffect": "shootSmallSmoke",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ]
+}

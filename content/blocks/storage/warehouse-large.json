@@ -1,0 +1,23 @@
+{
+  "type": "StorageBlock",
+  "name": "warehouse-large",
+  "localizedName": "大仓库",
+  "description": "大型存储建筑，容量是普通仓库的两倍多。",
+  "size": 3,
+  "health": 800,
+  "itemCapacity": 800,
+  "category": "effect",
+  "requirements": [
+    { "item": "star-shard", "amount": 80 },
+    { "item": "star-iron", "amount": 60 },
+    { "item": "glow-alloy", "amount": 40 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": ["wei-boland"],
+  "research": {
+    "parent": "warehouse",
+    "objectives": [
+      { "type": "OnSector", "preset": "night-ridge" }
+    ]
+  }
+}

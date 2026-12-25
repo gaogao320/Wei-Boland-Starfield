@@ -1,0 +1,21 @@
+
+  {
+    "type": "Item",
+    "name": "blast-crystal",
+    "localizedName": "爆晶",
+    "description": "将星辉碎晶、煤块与砂砾压缩混合而成的高爆物质，极不稳定。",
+    "color": "FF4500",
+    "explosiveness": 1.2,
+    "flammability": 1.5,
+    "cost": 3,
+    "shownPlanets": [ "wei-boland" ],
+    "research": {
+      "parent": "glow-coal",
+      "objectives": [
+        {
+          "type": "OnSector",
+          "preset": "twin-ridges"
+        }
+      ]
+    }
+  }

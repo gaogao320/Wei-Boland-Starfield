@@ -1,0 +1,71 @@
+{
+  "type": "mech",
+  "name": "tian-shu",
+  "localizedName": "天枢·筑城者",
+  "description": "【T1 陆军支援】多用途工程悬浮机。搭载轻型能量力场，能就地建造防御工事并缓慢修复友军。",
+  "speed": 1.2,
+
+  "flying": false,
+  "legCount": 4,
+  "legLength": 10,
+  "legBaseOffset": 2,
+  "legMoveSpace": 1.5,
+  "legPairOffset": 0,
+  "legExtension": 2,
+  "legContinuousMove": true,
+  "legSpeed": 0.1,
+  "health": 1000,
+  "armor": 4,
+  "hitSize": 14,
+  "drag": 0.2,
+  "buildSpeed": 1.2,
+  "buildRange": 180,
+  "abilities": [
+    {
+      "type": "ForceFieldAbility",
+      "radius": 50,
+      "regen": 2,
+      "max": 500,
+      "cooldown": 400,
+      "color": "9B89FFff"
+    },
+    {
+      "type": "RepairFieldAbility",
+      "amount": 3,
+      "reload": 150,
+      "range": 60,
+      "healEffect": "healWave"
+    }
+  ],
+  "weapons": [
+    {
+      "name": "tian-shu-weopen",
+      "x": 8,
+      "y": 0,
+      "reload": 35,
+      "shootSound": "shootLaser",
+      "targetAir": true,
+      "targetGround": true,
+      "shootCone": 30,
+      "bullet": {
+        "type": "LaserBulletType",
+        "damage": 35,
+        "length": 160,
+        "width": 14,
+        "lifetime": 20,
+        "pierce": true,
+        "pierceCap": -1,
+        "pierceBuilding": true,
+        "colors": [ "9B89FFff", "7B68EEff", "4B0082ff" ],
+        "lightColor": "9B89FFff",
+        "lightRadius": 20,
+        "hitEffect": "hitLaser",
+        "despawnEffect": "hitLaser",
+        "shootEffect": "lancerLaserShoot",
+        "smokeEffect": "none",
+        "status": "shocked",
+        "statusDuration": 30
+      }
+    }
+  ]
+}

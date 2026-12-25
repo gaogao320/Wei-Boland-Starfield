@@ -1,0 +1,19 @@
+{
+  "type": "Wall",
+  "name": "alloy-wall-large",
+  "localizedName": "星辉合金墙·大型",
+  "description": "大面积的重型装甲墙，能阻挡最猛烈的物理炮火。",
+  "health": 8000,
+  "size": 2,
+  "armor": 18,
+  "category": "defense",
+  "requirements": [
+    { "item": "glow-alloy", "amount": 40 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "alloy-wall",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

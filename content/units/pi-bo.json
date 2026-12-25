@@ -1,0 +1,117 @@
+{
+  "type": "naval",
+  "name": "pi-bo",
+  "localizedName": "劈波·斩浪斧",
+  "description": "【T1 海军战门】重装多炮塔巡洋舰。舰首搭载远程主炮，两翼配备重型鱼雷，尾部配有近防自卫炮。",
+  "speed": 0.85,
+  "health": 1200,
+  "armor": 5,
+  "hitSize": 20,
+  "drag": 0.1,
+  "accel": 0.05,
+  "flying": false,
+
+  "weapons": [
+    {
+      "name": "pi-bo-main-cannon",
+      "localizedName": "远程火炮",
+      "x": 0,
+      "y": 2.5,
+      "reload": 90,
+      "shootSound": "shootBig",
+      "rotate": true,
+      "mirror": false,
+      "rotateSpeed": 1.5,
+      "shootCone": 45,
+      "top": true,
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "layer": 110,
+        "damage": 130, // 👈 稍微加点伤害，对得起超远射程
+        "speed": 4.0, // 👈 弹速稍微降一点，突出重炮的抛物线
+        "lifetime": 90, // 👈 核心：从 60 拉长到 90！现在射程达到了 4.0 * 90 = 360
+        "width": 14,
+        "height": 14, // 👈 炮弹变大一圈
+        "splashDamage": 100, // 👈 溅射伤害提高
+        "splashDamageRadius": 32, // 👈 爆炸范围扩大
+        "homingPower": 0.03,
+        "homingRange": 80,
+        "frontColor": "FFA665ff",
+        "backColor": "d06b53ff",
+        "hitEffect": "massiveExplosion",
+        "shootEffect": "shootBigSmoke"
+      }
+    },
+    {
+      "name": "pi-bo-torpedo",
+      "localizedName": "侧翼鱼雷",
+      "x": 12,
+      "y": 0,
+      "mirror": true,
+      "reload": 60,
+      "shootSound": "shootMissile",
+      "rotate": true,
+      "rotateSpeed": 1.0, // 👈 极慢的转速，像重型液压机构
+
+      "rotationLimit": 5, // 👈 核心：物理旋转极限！只能偏离正前方 5 度
+      "shootCone": 5, // 👈 开火限制在 5 度内
+
+      "top": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 200,
+        "speed": 3.5,
+        "lifetime": 60,
+        "width": 8,
+        "height": 12,
+        "collideFloor": true,
+        "collidesAir": false,
+        "collidesGround": true,
+        "splashDamage": 30,
+        "splashDamageRadius": 24,
+        "frontColor": "4A9FD8ff",
+        "backColor": "2E2A5Aff",
+        "hitEffect": "massiveExplosion"
+      }
+    },
+    {
+      "name": "pi-bo-self-defense",
+      "localizedName": "近防自卫炮",
+      "x": 6,
+      "y": -6, // 👈 对准底部两个小炮塔
+      "rotate": true,
+      "mirror": true,
+      "reload": 10, // 高射速
+      "shootSound": "shoot",
+      "targetAir": true, // 防空
+      "targetGround": true, // 也能打地
+      "shootCone": 360, // 360度防身
+      "rotateSpeed": 10.0,
+      "top": true,
+      "bullet": {
+        "type": "BasicBulletType",
+        "layer": 110,
+        "damage": 10, // 单发伤害低
+        "speed": 12, // 弹速极快
+        "lifetime": 25,
+        "width": 4,
+        "height": 4,
+        "frontColor": "FFFFFFff",
+        "backColor": "A9A9A9ff",
+        "hitEffect": "hitBulletSmall"
+      }
+    }
+  ],
+
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-core",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "sand-shore"
+      }
+    ]
+  }
+}

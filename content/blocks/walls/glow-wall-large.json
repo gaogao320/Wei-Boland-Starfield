@@ -1,0 +1,23 @@
+{
+  "type": "Wall",
+  "name": "glow-wall-large",
+  "localizedName": "辉光墙·大型",
+  "description": "大面积辉光墙体，提供更强防御。",
+  "size": 2,
+  "health": 2440,
+  "armor": 2,
+  "requirements": [
+    {
+      "item": "star-shard",
+      "amount": 24
+    }
+  ],
+  "research": {
+    "parent": "glow-wall",
+    "name": "glow-wall-large",
+    "cost": 20
+  },
+  "category": "defense",
+  "alwaysUnlocked": false
+  
+}

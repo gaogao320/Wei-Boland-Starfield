@@ -1,0 +1,21 @@
+{
+  "type": "Wall",
+  "name": "iron-wall",
+  "localizedName": "星辉铁墙",
+  "description": "含有特殊金属晶格的墙体，能够完全吸收并隔绝敌方激光。",
+  "health": 600,
+  "size": 1,
+  "armor": 5,
+  "absorbLasers": true,
+  "category": "defense",
+  "requirements": [
+    { "item": "star-shard", "amount": 5 },
+    { "item": "star-iron", "amount": 10 }
+  ],
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-wall",
+    "objectives": [{ "type": "OnSector", "preset": "twin-ridges" }]
+  }
+}

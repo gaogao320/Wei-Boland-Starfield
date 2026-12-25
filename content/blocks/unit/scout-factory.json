@@ -1,0 +1,57 @@
+{
+  "type": "UnitFactory",
+  "name": "scout-factory",
+  "localizedName": "侦察单位制造厂",
+  "description": "生产T1侦察型陆军和空军单位。",
+  "size": 3,
+  "health": 400,
+  "armor": 3,
+  "category": "units",
+  "consumes": {
+    "power": 1.5
+  }
+    "plans": [
+      {
+        "unit": "ji-ying",
+        "time": 1200,
+        "requirements": [
+          {
+            "item": "star-shard",
+            "amount": 20
+          }
+        ]
+      },
+      {
+        "unit": "scout",
+        "time": 1000,
+        "requirements": [
+          {
+            "item": "star-shard",
+            "amount": 15
+          }
+        ]
+      }
+    ],
+    "requirements": [
+      {
+        "item": "star-shard",
+        "amount": 60
+      },
+      {
+        "item": "star-iron",
+        "amount": 40
+      }
+    ],
+    "alwaysUnlocked": false,
+    "shownPlanets": [ "wei-boland" ],
+    "hideDatabase": false,
+    "research": {
+      "parent": "glow-core",
+      "objectives": [
+        {
+          "type": "OnSector",
+          "preset": "outpost"
+        }
+      ]
+    }
+  }

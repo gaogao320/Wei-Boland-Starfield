@@ -1,0 +1,20 @@
+{
+  "type": "Item",
+  "name": "glow-alloy",
+  "localizedName": "辉光合金",
+  "description": "中级材料，由星辉碎晶和辉光石墨冶炼而成。",
+  "color": "FFD700",
+  "hardness": 3,
+  "cost": 2,
+  "alwaysUnlocked": false,
+  "shownPlanets": [ "wei-boland" ],
+  "research": {
+    "parent": "glow-graphite",
+    "objectives": [
+      {
+        "type": "OnSector",
+        "preset": "night-ridge"
+      }
+    ]
+  }
+}

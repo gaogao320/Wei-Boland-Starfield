@@ -1,0 +1,45 @@
+{
+  "name": "wasteland",
+  "localizedName": "荒原",
+  "description": "第一关：在星辉岩平原建立基础工业，抵御Crux侦察兵。",
+  "planet": "wei-boland",
+  "sector": 0,
+  "icon": "sector-wasteland",
+  "difficulty": 1,
+  "captureWave": 10,
+  "isLastSector": false,
+  "startingBlock": "glow-core",
+  "hideDatabase": false,
+  "alwaysUnlocked": true,
+  "researchZone": "wei-boland-tech",
+  "research": {
+    "parent": "glow-core"
+  },
+  "overrideLaunchDefaults": true,
+  "addStartingItems": true,
+  "allowLaunchSchematics": false,
+  "allowLaunchLoadout": false,
+  "rules": {
+    "coreDestroyClear": true,
+    "unitPayloadsExplode": true,
+    "showSpawns": true,
+    "randomWaveAI": false,
+    "hiddenItems": [
+      "copper",
+      "lead",
+      "graphite",
+      "coal",
+      "titanium",
+      "thorium",
+      "plastanium",
+      "phase-fabric",
+      "surge-alloy",
+      "sand",
+      "scrap",
+      "spore-pod",
+      "pyratite",
+      "blast-compound",
+      "metaglass"
+    ]
+  }
+}
